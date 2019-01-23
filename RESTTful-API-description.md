@@ -91,9 +91,9 @@ You can get a maximum of <strong>2 points in this section</strong>
 
 ---
 
-:pencil2:
 
-The project API is a specialist API for distributing movie resources, tools for movie reviewers and a comprehensive environment for film enthusiasts. 
+
+:pencil2: The project API is a specialist API for distributing movie resources, tools for movie reviewers and a comprehensive environment for film enthusiasts. 
 
 ## Main concepts and relations
 ---
@@ -139,10 +139,7 @@ In this section you can get a maximum of <strong>1.5 points:</strong>
 
 ---
 
-
-
 :pencil2: *Write here your text and draw the diagram*
-
 
 
 ## API uses
