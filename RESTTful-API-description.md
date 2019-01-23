@@ -224,8 +224,16 @@ You can get a maximum of <strong>2.5 points</strong> in this secton:
 
 
 
-:pencil2: *Write here your text*
+:pencil2:  :bookmark_tabs:  Content that must be included in the section
+Find at least one API that resembles the functionality provided by yours. Explain in detail the functionality provided by the API. Classify the API according to its type (RPC, CRUD REST, pure REST, hypermedia driven ...) justifying your selection. Provide at least one example client that uses this API.
+The purpose of this task is to get more familiar with what an API is. This will be helpful in describing your own API. Therefore, it is recommended to do this section after you have decided the topic of your project but before writing your API description.
 
+The selected API is similar or related to the project topic: 0.5
+The API classified correctly, and is described in terms of offered functionality: 1.0
+An example of a client that uses this API is provided, explaining briefly what it does: 0.5
+An additional API is provided 0.5
+
+✏️ 
 
 
 ## Resources allocation
