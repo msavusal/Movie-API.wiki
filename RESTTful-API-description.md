@@ -96,7 +96,9 @@ The description includes a clear justification of why this project is useful. Wh
 The description describes an API - not an application or client: 1.0
 This means that the description is written in terms of the functionality it makes available for clients, and internal working of the API tip: don't think about human users when writing the description - think about machines
 
-:pencil2: The project API is a specialist API for distributing movie resources, tools for movie reviewers and a comprehensive environment for film enthusiasts. The API permits users to watch, review and comment movies. The movie list contains a list of movies and movie meta data, reviews, overlayed comments and movies. Each movie can have 0 or more reviews. Users can write and read reviews and comments in a movie. The API has 5 accessible resources, which are user, comment, movie, review, trailer, actor and category. Users can add movies, post review, write comments and modify movie details. Anyone can access the movie resources, for example use the API to get specific actors, trailers, reviews or categories. 
+:pencil2: The Movie API is offers sharing and displaying video material, tools for creating and distributing text based reviews and comments about movies and  film enthusiasts. Video resources can be fetched using the API. Text based reviews and comments can be created by users with credentials, which are 
+
+The movie list contains a list of movies and movie meta data, reviews, overlayed comments and movies. Each movie can have 0 or more reviews. Users can write and read reviews and comments in a movie. The API has 5 accessible resources, which are user, comment, movie, review, trailer, actor and category. Users can add movies, post review, write comments and modify movie details. Anyone can access the movie resources, for example use the API to get specific actors, trailers, reviews or categories. 
 
 A user has a username and password. 
 
@@ -107,7 +109,7 @@ A user has a username and password.
 :bookmark_tabs:&nbsp;&nbsp;<strong>Content that must be included in the section</strong>
 </summary>
 
-<bloquote>
+ a<bloquote>
 <strong>Define</strong> the <strong>main concepts</strong> and describe the <strong>relations</strong> among them textually. Roughly, a concept is a real-world entity that is expected to be of interest to users. This section will be used in Deadline 3 to generate the list of resources. Students should remember that some of the concepts might not be a resource by themselves, but just a part of it (resource property). In this section, students should not describe the RESTful resources, but identify which are the main ideas of the API. Do not forget to include the relations among the concepts.
 
 A description of the main concepts for the Forum API could be: 
