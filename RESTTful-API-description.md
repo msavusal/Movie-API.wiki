@@ -91,7 +91,7 @@ You can get a maximum of <strong>2 points in this section</strong>
 
 ---
 
-:pencil2: The Movie API offers sharing and displaying of video materials in a structured environment, tools for creating and distributing text based reviews and comments about movies. Video resources can be fetched using the API. Text based reviews and comments can be created by users with credentials, which are structured to around video materials.
+:pencil2: The Movie API offers sharing and displaying of video materials in a structured environment and the ability to create and distribute text based reviews and comments connected to the video materials. Video resources can be fetched using the API. Text based reviews and comments can be created by users with credentials, which are structured around video materials. 
 
 ## Main concepts and relations
 ---
