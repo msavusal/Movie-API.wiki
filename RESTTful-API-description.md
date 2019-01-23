@@ -93,10 +93,6 @@ You can get a maximum of <strong>2 points in this section</strong>
 
 :pencil2: The Movie API offers sharing and displaying of video materials in a structured environment, tools for creating and distributing text based reviews and comments about movies. Video resources can be fetched using the API. Text based reviews and comments can be created by users with credentials, which are structured to around video materials.
 
-The movie list contains a list of movies and movie meta data, reviews, overlayed comments and movies. Each movie can have 0 or more reviews. Users can write and read reviews and comments in a movie. The API has 5 accessible resources, which are user, comment, movie, review, trailer, actor and category. Users can add movies, post review, write comments and modify movie details. Anyone can access the movie resources, for example use the API to get specific actors, trailers, reviews or categories. 
-
-A user has a username and password. 
-
 ## Main concepts and relations
 ---
 <details>
@@ -141,8 +137,9 @@ In this section you can get a maximum of <strong>1.5 points:</strong>
 
 ---
 
-:pencil2: 
+:pencil2: The movie list contains a list of movies and movie meta data, reviews, overlayed comments and movies. Each movie can have 0 or more reviews. Users can write and read reviews and comments in a movie. The API has 5 accessible resources, which are user, comment, movie, review, trailer, actor and category. Users can add movies, post review, write comments and modify movie details. Anyone can access the movie resources, for example use the API to get specific actors, trailers, reviews or categories. 
 
+A user has a username and password. 
 
 ## API uses
 ---
