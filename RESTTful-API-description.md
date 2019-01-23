@@ -141,6 +141,7 @@ In this section you can get a maximum of <strong>1.5 points:</strong>
 
 A user has a username, password and email. 
 
+![Resources Diagram](https://raw.githubusercontent.com/wiki/msavusal/Movie-API/uploads/resources-diagram.png)
 
 ## API uses
 ---
