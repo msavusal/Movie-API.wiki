@@ -139,7 +139,8 @@ In this section you can get a maximum of <strong>1.5 points:</strong>
 
 :pencil2: The movie list contains a list of movies and movie meta data, reviews, overlayed comments and movies. Each movie can have 0 or more reviews. Users can write and read reviews and comments in a movie. The API has 5 accessible resources, which are user, comment, movie, review, trailer, actor and category. Users can add movies, post review, write comments and modify movie details. Anyone can access the movie resources, for example use the API to get specific actors, trailers, reviews or categories. 
 
-A user has a username and password. 
+A user has a username, password and email. 
+
 
 ## API uses
 ---
