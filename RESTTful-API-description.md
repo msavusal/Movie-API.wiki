@@ -176,11 +176,14 @@ In this section you can get a maximum of <strong>2 points</strong>
 
 ---
 
+:pencil2: 
+The client descriptions are written clearly and explain what they are for: 0.5
+Descriptions outline what parts of the API each client uses, and how: 1.0
+At least two more examples of clients are provided (1-2 sentences per client):0.5
 
+There are two primary client groups for the API: People who want to review and comment movies and people who want to upload and share self-made movies and trailers. Individual movies can be reviewed by writing reviews which link to the movie, as well as leaving comments which automatically play during the movie. The API also offers a way for people to upload and share videos. All users can participate in adding movies to the database.
 
-:pencil2: *Write here your text*
-
-
+Other client groups are casual internet video watchers and people looking for movie reviews. The casual watcher will watch video resources, while the review seeker will read the text based movie reviews. 
 
 ## Related work
 ---
