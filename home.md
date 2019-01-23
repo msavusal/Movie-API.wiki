@@ -7,7 +7,7 @@ Spring 2019</th>
   </tr>
   <tr>
     <th>Group Number</th>
-    <td>text</td>
+    <td>9</td>
   </tr>
   <tr>
     <th>Project title</th>
