@@ -91,9 +91,14 @@ You can get a maximum of <strong>2 points in this section</strong>
 
 ---
 
+The description is clearly written and explains what the API is for: 0.5
+The description includes a clear justification of why this project is useful. Why do you want to build this API: 0.5
+The description describes an API - not an application or client: 1.0
+This means that the description is written in terms of the functionality it makes available for clients, and internal working of the API tip: don't think about human users when writing the description - think about machines
 
+:pencil2: The project API is a specialist API for distributing movie resources, tools for movie reviewers and a comprehensive environment for film enthusiasts. The API permits users to watch, review and comment movies. The movie list contains a list of movies and movie meta data, reviews, overlayed comments and movies. Each movie can have 0 or more reviews. Users can write and read reviews and comments in a movie. The API has 5 accessible resources, which are user, comment, movie, review, trailer, actor and category. Users can add movies, post review, write comments and modify movie details. Anyone can access the movie resources, for example use the API to get specific actors, trailers, reviews or categories. 
 
-:pencil2: The project API is a specialist API for distributing movie resources, tools for movie reviewers and a comprehensive environment for film enthusiasts. 
+A user has a username and password. 
 
 ## Main concepts and relations
 ---
@@ -139,9 +144,7 @@ In this section you can get a maximum of <strong>1.5 points:</strong>
 
 ---
 
-:pencil2: The API permits users to watch, review and comment movies. The movie list contains a list of movies and movie meta data, reviews, overlayed comments and movies. Each movie can have 0 or more reviews. Users can write and read reviews and comments in a movie. The API has 5 accessible resources, which are user, comment, movie, review, trailer, actor and category. Users can add movies, post review, write comments and modify movie details. Anyone can access the movie resources, for example use the API to get specific actors, trailers, reviews or categories. 
-
-A user has a username and password. 
+:pencil2: 
 
 
 ## API uses
