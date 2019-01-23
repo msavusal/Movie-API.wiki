@@ -222,10 +222,10 @@ You can get a maximum of <strong>2.5 points</strong> in this secton:
 
 ---
 
+:pencil2: 
+There are multiple APIs which offer similar functionalities as our Movie API. These are IMDB and Vimeo. IMDB allows users with credentials to add movies to the site and add text based reviews about the movies. Vimeo allows users with credentials to upload movies they have made themselves and share them with all users. 
 
-
-:pencil2:  :bookmark_tabs:  Content that must be included in the section
-Find at least one API that resembles the functionality provided by yours. Explain in detail the functionality provided by the API. Classify the API according to its type (RPC, CRUD REST, pure REST, hypermedia driven ...) justifying your selection. Provide at least one example client that uses this API.
+Classify the API according to its type (RPC, CRUD REST, pure REST, hypermedia driven ...) justifying your selection. Provide at least one example client that uses this API.
 The purpose of this task is to get more familiar with what an API is. This will be helpful in describing your own API. Therefore, it is recommended to do this section after you have decided the topic of your project but before writing your API description.
 
 The selected API is similar or related to the project topic: 0.5
