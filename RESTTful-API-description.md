@@ -245,4 +245,3 @@ An additional API is provided 0.5
 |Overview, Main concepts and relations|Markus Savusalo|4 hours| 
 |Web API description, Related work|Tuomas Savusalo|4 hours| 
 |||| 
-|||| 
