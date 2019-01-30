@@ -241,7 +241,7 @@ An additional API is provided 0.5
 ## Resources allocation
 |**Task** | **Student**|**Estimated time**|
 |:------: |:----------:|:----------------:|
-|||| 
+|jaa||| 
 |||| 
 |||| 
 |||| 
