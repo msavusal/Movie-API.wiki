@@ -1,7 +1,7 @@
 # Important information for Deadline 2
 
 
-:bangbang:&nbsp;&nbsp;**This chapter should be completed by Deadline 2** *(see course information at [Lovelace](http://lovelace.oulu.fi))*
+:bangbang:&nbsp;&nbsp;**This chapter should be completed by Deadline 2: 17.02.2019** *(see course information at [Lovelace](http://lovelace.oulu.fi))*
 
 ---
 <details>
