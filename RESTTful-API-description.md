@@ -93,7 +93,7 @@ You can get a maximum of <strong>2 points in this section</strong>
 
 :pencil2: The Movie API offers sharing and displaying of video materials in a structured environment and the ability to create and distribute text based reviews and comments connected to the video materials. Video resources can be fetched using the API. Text based reviews and comments can be created by users with credentials, which are structured around video materials. 
 
-Clients using this service can use the API to fetch video related information such as reviews of the whole video, opinions (user comments) on certain parts of the video and trailers. This information could be used for journalism purposes. The API can be extended to host other types of video content: recorded academic lectures and public information distribution.
+Clients using this service can use the API to fetch video related information such as reviews of the whole video, opinions (user comments) on certain parts of the video and trailers. This information could be used for journalism purposes. The API can be easily modified to curate different types of video content in different types of setting, including recorded academic lectures and public information distribution.
 
 ## Main concepts and relations
 ---
