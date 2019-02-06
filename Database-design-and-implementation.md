@@ -255,8 +255,8 @@ In this section you can get a maximum of 2.5 points.
 ## Resources allocation 
 |**Task** | **Student**|**Estimated time**|
 |:------: |:----------:|:----------------:|
-|||| 
-|||| 
-|||| 
+|Database design|Jaakko Seppänen & Markus Savusalo|3 Hours| 
+|Database implementation|Jaakko Seppänen|5 Hours| 
+|Database testing|Tuomas Savusalo & Markus Savusalo|4 hours| 
 |||| 
 |||| 
