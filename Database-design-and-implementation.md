@@ -116,7 +116,7 @@ You can get a maximum of 3 points after completing this section.
 ||||||| 
 
 :pencil2: *Do not forget to include a diagram presenting the relations*
-![Relations Diagram](https://raw.githubusercontent.com/wiki/msavusal/Movie-API/uploads/database-schema.PNG)
+![Relations Diagram](https://raw.githubusercontent.com/wiki/msavusal/Movie-API/uploads/database_schema.PNG)
 
 ## Database implementation
 ---
