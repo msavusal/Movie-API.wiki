@@ -124,6 +124,7 @@ You can get a maximum of 3 points after completing this section.
 |length||||||
 |actor_id||||||
 |video_path||||||
+|isAdmin||||||
 
 
 :pencil2: *Do not forget to include a diagram presenting the relations*
