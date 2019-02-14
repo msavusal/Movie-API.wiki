@@ -149,8 +149,8 @@ You can get a maximum of 3 points after completing this section.
 |**Name** | **Type**|**Restrictions**|**Description**|**Characteristics** | **Keys and foreign keys**|
 |:------: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
 |id|integer|NOT NULL|Integer number|UNIQUE|PRIMARY KEY|
-|user_id|integer||User ID key|UNIQUE|FOREIGN KEY|
-|movie_id|integer||Movie ID key|UNIQUE|FOREIGN KEY|
+|user_id|integer|NOT NULL|User ID key|UNIQUE|FOREIGN KEY|
+|movie_id|integer|NOT NULL|Movie ID key|UNIQUE|FOREIGN KEY|
 |text|text(400)||Text up to 400|UNIQUE||
 |rating|integer||Integer between 1 and 10||UNIQUE||
 |created|timestamp||Timestamp YYYY-MM-DD HH:MM:SS|UNIQUE||
