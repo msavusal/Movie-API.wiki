@@ -208,7 +208,7 @@ You can get a maximum of 3 points after completing this section.
 |:------: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
 |id|integer|NOT NULL|Integer number|UNIQUE|PRIMARY KEY|
 |name|string(100)||User name|||
-|isAdmin|boolean|NOT NULL|Admin true/false|||
+|isAdmin|boolean|NOT NULL|Admin group true/false|||
 |created|timestamp||Timestamp YYYY-MM-DD HH:MM:SS|||
 
 :pencil2: *Do not forget to include a diagram presenting the relations*
