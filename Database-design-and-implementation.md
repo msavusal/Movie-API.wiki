@@ -110,20 +110,20 @@ You can get a maximum of 3 points after completing this section.
 
 |**Name** | **Type**|**Restrictions**|**Description**|**Characteristics** | **Links**|
 |:------: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
-|id|integer||Integer number|||
-|user_id|integer||User ID key|||
-|movie_id|integer||Movie ID key|||
+|id|integer|PRIMARY KEY|Integer number|||
+|user_id|integer|FOREIGN KEY|User ID key|||
+|movie_id|integer|FOREIGN KEY|Movie ID key|||
 |text|text(400)||Text up to 400|||
 |timestamp|string(30)||String of characters (max display size 30)|||
 |created|timestamp||Timestamp YYYY-MM-DD HH:MM:SS|||
-|category_id|integer||Category ID Key|||
-|password|string(200)||String of characters (max display size 200)||
-|email|string(100)||E-mail address|||
+|category_id|integer|FOREIGN KEY|Category ID Key|||
+|password|string(200)|NOT NULL|String of characters (max display size 200)||
+|email|string(100)|NOT NULL|E-mail address|||
 |rating|integer||Integer between 1 and 10|||
 |length|string||HH:MM:SS|||
-|actor_id|integer||Actor ID key|||
-|video_path|text(500)|||||
-|isAdmin|binary||||||
+|actor_id|integer|FOREIGN KEY|Actor ID key|||
+|video_path|text(500)||Text url path of video|||
+|isAdmin|binary||Admin ID||||
 
 :pencil2: *Do not forget to include a diagram presenting the relations*
 ![Relations Diagram](https://raw.githubusercontent.com/wiki/msavusal/Movie-API/uploads/database_schema.PNG)
