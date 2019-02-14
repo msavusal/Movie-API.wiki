@@ -208,8 +208,8 @@ You can get a maximum of 3 points after completing this section.
 |**Name** | **Type**|**Restrictions**|**Description**|**Characteristics** | **Keys and foreign keys**|
 |:------: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
 |id|integer|NOT NULL|Integer number|UNIQUE|PRIMARY KEY|
-|name|string(100)||User name||UNIQUE||
-|isAdmin|binary||Admin ID||UNIQUE||
+|name|string(100)||User name|UNIQUE||
+|isAdmin|binary||Admin ID|UNIQUE||
 |created|timestamp||Timestamp YYYY-MM-DD HH:MM:SS|UNIQUE||
 
 :pencil2: *Do not forget to include a diagram presenting the relations*
