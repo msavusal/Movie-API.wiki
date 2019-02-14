@@ -108,7 +108,6 @@ You can get a maximum of 3 points after completing this section.
 
 :pencil2: *The table can have the following structure*
 
-
 **Comment**
 
 |**Name** | **Type**|**Restrictions**|**Description**|**Characteristics** | **Keys and foreign keys**|
@@ -116,9 +115,9 @@ You can get a maximum of 3 points after completing this section.
 |id|integer|NOT NULL|Integer number|UNIQUE|PRIMARY KEY|
 |user_id|integer|NOT NULL|User ID key|UNIQUE|FOREIGN KEY|
 |movie_id|integer|NOT NULL|Movie ID key|UNIQUE|FOREIGN KEY|
-|text|text(400)||Text up to 400|UNIQUE||
-|timestamp|string(30)||String of characters (max display size 30)|UNIQUE||
-|created|timestamp||Timestamp YYYY-MM-DD HH:MM:SS|UNIQUE|||
+|text|text(400)||Text up to 400|||
+|timestamp|string(30)||String of characters (max display size 30)|||
+|created|timestamp||Timestamp YYYY-MM-DD HH:MM:SS||||
 
 **MovieCategory**
 
@@ -127,23 +126,23 @@ You can get a maximum of 3 points after completing this section.
 |id|integer|NOT NULL|Integer number|UNIQUE|PRIMARY KEY|
 |movie_id|integer|NOT NULL|Movie ID key|UNIQUE|FOREIGN KEY|
 |category_id|integer|NOT NULL|Category ID Key|UNIQUE|FOREIGN KEY|
-|created|timestamp||Timestamp YYYY-MM-DD HH:MM:SS|UNIQUE||
+|created|timestamp||Timestamp YYYY-MM-DD HH:MM:SS|||
 
 **Category**
 
 |**Name** | **Type**|**Restrictions**|**Description**|**Characteristics** | **Keys and foreign keys**|
 |:------: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
 |id|integer|NOT NULL|Integer number|UNIQUE|PRIMARY KEY|
-|name|string(100)||User name|UNIQUE||
-|created|timestamp||Timestamp YYYY-MM-DD HH:MM:SS|UNIQUE||
+|name|string(100)||User name|||
+|created|timestamp||Timestamp YYYY-MM-DD HH:MM:SS|||
 
 **User**
 
 |**Name** | **Type**|**Restrictions**|**Description**|**Characteristics** | **Keys and foreign keys**|
 |:------: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
 |id|integer|NOT NULL|Integer number|UNIQUE|PRIMARY KEY|
-|name|string(100)||User name|UNIQUE||
-|created|timestamp||Timestamp YYYY-MM-DD HH:MM:SS|UNIQUE||
+|name|string(100)||User name|||
+|created|timestamp||Timestamp YYYY-MM-DD HH:MM:SS|||
 
 **Review**
 
@@ -152,19 +151,19 @@ You can get a maximum of 3 points after completing this section.
 |id|integer|NOT NULL|Integer number|UNIQUE|PRIMARY KEY|
 |user_id|integer|NOT NULL|User ID key|UNIQUE|FOREIGN KEY|
 |movie_id|integer|NOT NULL|Movie ID key|UNIQUE|FOREIGN KEY|
-|text|text(400)||Text up to 400|UNIQUE||
-|rating|integer||Integer between 1 and 10|UNIQUE||
-|created|timestamp||Timestamp YYYY-MM-DD HH:MM:SS|UNIQUE||
+|text|text(400)||Text up to 400|||
+|rating|integer||Integer between 1 and 10|||
+|created|timestamp||Timestamp YYYY-MM-DD HH:MM:SS|||
 
 **Movie**
 
 |**Name** | **Type**|**Restrictions**|**Description**|**Characteristics** | **Keys and foreign keys**|
 |:------: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
 |id|integer|NOT NULL|Integer number|UNIQUE|PRIMARY KEY|
-|title|string(400)||Title of Movie|UNIQUE||
-|length|string||HH:MM:SS|UNIQUE||
-|rating|integer||Integer between 1 and 10|UNIQUE||
-|created|timestamp||Timestamp YYYY-MM-DD HH:MM:SS|UNIQUE||
+|title|string(400)||Title of Movie|||
+|length|string||HH:MM:SS|||
+|rating|integer||Integer between 1 and 10|||
+|created|timestamp||Timestamp YYYY-MM-DD HH:MM:SS|||
 
 **UserGroup**
 
@@ -181,8 +180,8 @@ You can get a maximum of 3 points after completing this section.
 |:------: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
 |id|integer|NOT NULL|Integer number|UNIQUE|PRIMARY KEY|
 |user_id|integer|NOT NULL|User ID key|UNIQUE|FOREIGN KEY|
-|name|string(100)||User name|UNIQUE||
-|created|timestamp||Timestamp YYYY-MM-DD HH:MM:SS|UNIQUE||
+|name|string(100)||User name|||
+|created|timestamp||Timestamp YYYY-MM-DD HH:MM:SS|||
 
 **MovieActor**
 
@@ -191,7 +190,7 @@ You can get a maximum of 3 points after completing this section.
 |id|integer|NOT NULL|Integer number|UNIQUE|PRIMARY KEY|
 |actor_id|integer|NOT NULL|Actor ID key|UNIQUE|FOREIGN KEY|
 |movie_id|integer|NOT NULL|Movie ID key|UNIQUE|FOREIGN KEY|
-|created|timestamp||Timestamp YYYY-MM-DD HH:MM:SS|UNIQUE||
+|created|timestamp||Timestamp YYYY-MM-DD HH:MM:SS|||
 
 **Trailer**
 
@@ -200,17 +199,17 @@ You can get a maximum of 3 points after completing this section.
 |id|integer|NOT NULL|Integer number|UNIQUE|PRIMARY KEY|
 |user_id|integer|NOT NULL|User ID key|UNIQUE|FOREIGN KEY|
 |movie_id|integer|NOT NULL|Movie ID key|UNIQUE|FOREIGN KEY|
-|video_path|text(500)||Text url path of video|UNIQUE||
-|created|timestamp||Timestamp YYYY-MM-DD HH:MM:SS|UNIQUE||
+|video_path|text(500)||Text url path of video|||
+|created|timestamp||Timestamp YYYY-MM-DD HH:MM:SS|||
 
 **Group**
 
 |**Name** | **Type**|**Restrictions**|**Description**|**Characteristics** | **Keys and foreign keys**|
 |:------: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
 |id|integer|NOT NULL|Integer number|UNIQUE|PRIMARY KEY|
-|name|string(100)||User name|UNIQUE||
-|isAdmin|binary||Admin ID|UNIQUE||
-|created|timestamp||Timestamp YYYY-MM-DD HH:MM:SS|UNIQUE||
+|name|string(100)||User name|||
+|isAdmin|binary||Admin ID|||
+|created|timestamp||Timestamp YYYY-MM-DD HH:MM:SS|||
 
 :pencil2: *Do not forget to include a diagram presenting the relations*
 ![Relations Diagram](https://raw.githubusercontent.com/wiki/msavusal/Movie-API/uploads/database_schema.PNG)
