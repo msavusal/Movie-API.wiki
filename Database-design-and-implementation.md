@@ -117,11 +117,13 @@ You can get a maximum of 3 points after completing this section.
 |text|text(400)||Text up to 400|||
 |timestamp|string(30)||String of character(max display size 30)|||
 |created|timestamp||Timestamp HH:MM:SS||||
-|||||||
-|||||||
-|||||||
-|||||||
-|||||||
+|category_id||||||
+|password||||||
+|email||||||
+|rating||||||
+|length||||||
+|actor_id||||||
+|video_path||||||
 
 
 :pencil2: *Do not forget to include a diagram presenting the relations*
