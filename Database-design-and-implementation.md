@@ -133,7 +133,7 @@ You can get a maximum of 3 points after completing this section.
 |**Name** | **Type**|**Restrictions**|**Description**|**Characteristics** | **Keys and foreign keys**|
 |:------: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
 |id|integer|NOT NULL|Integer number|UNIQUE|PRIMARY KEY|
-|name|string(100)||User name|||
+|name|string(100)||Category name|||
 |created|timestamp||Timestamp YYYY-MM-DD HH:MM:SS|||
 
 **User**
@@ -180,7 +180,7 @@ You can get a maximum of 3 points after completing this section.
 |:------: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
 |id|integer|NOT NULL|Integer number|UNIQUE|PRIMARY KEY|
 |user_id|integer|NOT NULL|User ID key|UNIQUE|FOREIGN KEY|
-|name|string(100)||User name|||
+|name|string(100)||Actor name|||
 |created|timestamp||Timestamp YYYY-MM-DD HH:MM:SS|||
 
 **MovieActor**
@@ -207,7 +207,7 @@ You can get a maximum of 3 points after completing this section.
 |**Name** | **Type**|**Restrictions**|**Description**|**Characteristics** | **Keys and foreign keys**|
 |:------: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
 |id|integer|NOT NULL|Integer number|UNIQUE|PRIMARY KEY|
-|name|string(100)||User name|||
+|name|string(100)||Group name|||
 |isAdmin|boolean|NOT NULL|Admin group true/false|||
 |created|timestamp||Timestamp YYYY-MM-DD HH:MM:SS|||
 
