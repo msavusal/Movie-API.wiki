@@ -189,7 +189,7 @@ You can get a maximum of 3 points after completing this section.
 |**Name** | **Type**|**Restrictions**|**Description**|**Characteristics** | **Keys and foreign keys**|
 |:------: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
 |id|integer|NOT NULL|Integer number|UNIQUE|PRIMARY KEY|
-|actor_id|integer||Actor ID key|UNIQUE||
+|actor_id|integer|NOT NULL|Actor ID key|UNIQUE|FOREIGN KEY|
 |movie_id|integer|NOT NULL|Movie ID key|UNIQUE|FOREIGN KEY|
 |created|timestamp||Timestamp YYYY-MM-DD HH:MM:SS|UNIQUE||
 
