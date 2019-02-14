@@ -182,7 +182,7 @@ You can get a maximum of 3 points after completing this section.
 |id|integer|NOT NULL|Integer number|UNIQUE|PRIMARY KEY|
 |user_id|integer|NOT NULL|User ID key|UNIQUE|FOREIGN KEY|
 |name|string(100)||User name|UNIQUE||
-|created|timestamp|Timestamp YYYY-MM-DD HH:MM:SS|UNIQUE||
+|created|timestamp||Timestamp YYYY-MM-DD HH:MM:SS|UNIQUE||
 
 **MovieActor**
 
