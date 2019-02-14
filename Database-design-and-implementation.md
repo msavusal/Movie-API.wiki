@@ -140,7 +140,7 @@ You can get a maximum of 3 points after completing this section.
 
 |**Name** | **Type**|**Restrictions**|**Description**|**Characteristics** | **Keys and foreign keys**|
 |:------: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
-|id|integer||Integer number|UNIQUE|PRIMARY KEY|
+|id|integer|NOT NULL|Integer number|UNIQUE|PRIMARY KEY|
 |name|string(100)||User name|UNIQUE||
 |created|timestamp||Timestamp YYYY-MM-DD HH:MM:SS|UNIQUE||
 
