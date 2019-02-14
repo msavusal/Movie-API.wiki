@@ -163,7 +163,7 @@ You can get a maximum of 3 points after completing this section.
 |id|integer|NOT NULL|Integer number|UNIQUE|PRIMARY KEY|
 |title|string(400)||Title of Movie|UNIQUE||
 |length|string||HH:MM:SS|UNIQUE||
-|rating|integer|Integer between 1 and 10|UNIQUE||
+|rating|integer||Integer between 1 and 10|UNIQUE||
 |created|timestamp||Timestamp YYYY-MM-DD HH:MM:SS|UNIQUE||
 
 **UserGroup**
