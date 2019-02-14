@@ -108,10 +108,9 @@ You can get a maximum of 3 points after completing this section.
 
 :pencil2: *The table can have the following structure*
 
-
 **Comment**
 
-|**Name** | **Type**|**Restrictions**|**Description**|**Characteristics** | **Links**|
+|**Name** | **Type**|**Restrictions**|**Description**|**Characteristics** | **Keys and foreign keys**|
 |:------: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
 |id|integer|NOT NULL, PRIMARY KEY|Integer number|UNIQUE||
 |user_id|integer||User ID key|UNIQUE||
@@ -122,7 +121,7 @@ You can get a maximum of 3 points after completing this section.
 
 **MovieCategory**
 
-|**Name** | **Type**|**Restrictions**|**Description**|**Characteristics** | **Links**|
+|**Name** | **Type**|**Restrictions**|**Description**|**Characteristics** | **Keys and foreign keys**|
 |:------: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
 |id|integer|NOT NULL, PRIMARY KEY|Integer number|UNIQUE||
 |movie_id|integer||Movie ID key|UNIQUE||
@@ -131,7 +130,7 @@ You can get a maximum of 3 points after completing this section.
 
 **Category**
 
-|**Name** | **Type**|**Restrictions**|**Description**|**Characteristics** | **Links**|
+|**Name** | **Type**|**Restrictions**|**Description**|**Characteristics** | **Keys and foreign keys**|
 |:------: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
 |id|integer|NOT NULL, PRIMARY KEY|Integer number|UNIQUE||
 |name|string(100)||User name|UNIQUE||
@@ -139,7 +138,7 @@ You can get a maximum of 3 points after completing this section.
 
 **User**
 
-|**Name** | **Type**|**Restrictions**|**Description**|**Characteristics** | **Links**|
+|**Name** | **Type**|**Restrictions**|**Description**|**Characteristics** | **Keys and foreign keys**|
 |:------: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
 |id|integer||Integer number|UNIQUE||
 |name|string(100)||User name|UNIQUE||
@@ -147,7 +146,7 @@ You can get a maximum of 3 points after completing this section.
 
 **Review**
 
-|**Name** | **Type**|**Restrictions**|**Description**|**Characteristics** | **Links**|
+|**Name** | **Type**|**Restrictions**|**Description**|**Characteristics** | **Keys and foreign keys**|
 |:------: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
 |id|integer|NOT NULL, PRIMARY KEY|Integer number|UNIQUE||
 |user_id|integer||User ID key|UNIQUE||
@@ -158,7 +157,7 @@ You can get a maximum of 3 points after completing this section.
 
 **Movie**
 
-|**Name** | **Type**|**Restrictions**|**Description**|**Characteristics** | **Links**|
+|**Name** | **Type**|**Restrictions**|**Description**|**Characteristics** | **Keys and foreign keys**|
 |:------: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
 |id|integer|NOT NULL, PRIMARY KEY|Integer number|UNIQUE||
 |title|string(400)||Title of Movie|UNIQUE||
@@ -168,7 +167,7 @@ You can get a maximum of 3 points after completing this section.
 
 **UserGroup**
 
-|**Name** | **Type**|**Restrictions**|**Description**|**Characteristics** | **Links**|
+|**Name** | **Type**|**Restrictions**|**Description**|**Characteristics** | **Keys and foreign keys**|
 |:------: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
 |id|integer|NOT NULL, PRIMARY KEY|Integer number|UNIQUE||
 |user_id|integer|User ID key||UNIQUE||
@@ -177,7 +176,7 @@ You can get a maximum of 3 points after completing this section.
 
 **Actor**
 
-|**Name** | **Type**|**Restrictions**|**Description**|**Characteristics** | **Links**|
+|**Name** | **Type**|**Restrictions**|**Description**|**Characteristics** | **Keys and foreign keys**|
 |:------: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
 |id|integer|NOT NULL, PRIMARY KEY|Integer number|UNIQUE||
 |user_id|integer||User ID key|UNIQUE||
@@ -186,7 +185,7 @@ You can get a maximum of 3 points after completing this section.
 
 **MovieActor**
 
-|**Name** | **Type**|**Restrictions**|**Description**|**Characteristics** | **Links**|
+|**Name** | **Type**|**Restrictions**|**Description**|**Characteristics** | **Keys and foreign keys**|
 |:------: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
 |id|integer|NOT NULL, PRIMARY KEY|Integer number|UNIQUE||
 |actor_id|integer||Actor ID key|UNIQUE||
@@ -195,7 +194,7 @@ You can get a maximum of 3 points after completing this section.
 
 **Trailer**
 
-|**Name** | **Type**|**Restrictions**|**Description**|**Characteristics** | **Links**|
+|**Name** | **Type**|**Restrictions**|**Description**|**Characteristics** | **Keys and foreign keys**|
 |:------: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
 |id|integer|NOT NULL, PRIMARY KEY|Integer number|UNIQUE||
 |user_id|integer||User ID key|UNIQUE||
@@ -205,7 +204,7 @@ You can get a maximum of 3 points after completing this section.
 
 **Group**
 
-|**Name** | **Type**|**Restrictions**|**Description**|**Characteristics** | **Links**|
+|**Name** | **Type**|**Restrictions**|**Description**|**Characteristics** | **Keys and foreign keys**|
 |:------: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
 |id|integer|NOT NULL, PRIMARY KEY|Integer number|UNIQUE||
 |name|string(100)|User name||UNIQUE||
