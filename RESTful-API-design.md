@@ -173,16 +173,25 @@ ___
 
 :pencil2: *This table might serve you as a guide*
 
-|         | **GET**|**PUT**|**PATCH**|**POST**|**DELETE**|
-|:------: |:------:|:-----:|:-------:|:------:|:--------:|
-|Resource Name 1|||||| 
-|Resource Name 2||||||  
-|Resource Name 3||||||  
-|Resource Name 4|||||| 
-|Resource Name 5||||||  
+|                    | **GET**|**PUT**|**PATCH**|**POST**|**DELETE**|
+|:-----------------: |:------:|:-----:|:-------:|:------:|:--------:|
+|    Front page      |        |       |         |        |          | 
+|    Users           |        |       |         |        |          | 
+|    Groups          |        |       |         |        |          | 
+|    Reviews         |        |       |         |        |          | 
+|    Comments        |        |       |         |        |          | 
+|    Actors          |        |       |         |        |          | 
+|    Categories      |        |       |         |        |          | 
+|    Movies          |        |       |         |        |          | 
+|    Users           |        |       |         |        |          | 
+|    Groups          |        |       |         |        |          | 
+|    Reviews         |        |       |         |        |          | 
+|    Comments        |        |       |         |        |          | 
+|    Actors          |        |       |         |        |          | 
+|    Categories      |        |       |         |        |          | 
+|    Movies          |        |       |         |        |          | 
 
 :pencil2: *Do not forget to include the sequence diagram*
-
 
 ## API design
 
