@@ -115,16 +115,16 @@ You can get a maximum of 2.5 points after completing this section.
 
 :pencil2: *This table might serve you as a guide*
 
-|  Resource name       | Resource url | Resource description |
-|:-------------------: |:------------:|:--------------------:|
-|Front page|127.0.0.1:8000/"|API root / Front page|
-|Users|127.0.0.1:8000/users/|                      |
-|Groups|127.0.0.1:8000/groups/|                      |
-|Reviews|127.0.0.1:8000/reviews/|                      |
-|Comments|127.0.0.1:8000/comments/|                      |
-|Actors|127.0.0.1:8000/actors/"        |                      |
-|categories|127.0.0.1:8000/categories/|                      |
-|Movies|127.0.0.1:8000/movies/|                      |
+|  Resource name       | Resource url              | Resource description          |
+|:-------------------: |:-------------------------:|:-----------------------------:|
+|    Front page        |127.0.0.1:8000/"           |API root / Front page          |
+|    Users             |127.0.0.1:8000/users/      |                               |
+|    Groups            |127.0.0.1:8000/groups/     |                               |
+|    Reviews           |127.0.0.1:8000/reviews/    |                               |
+|    Comments          |127.0.0.1:8000/comments/   |                               |
+|    Actors            |127.0.0.1:8000/actors/     |                               |
+|    Categories        |127.0.0.1:8000/categories/ |                               |
+|    Movies            |127.0.0.1:8000/movies/     |                               |
 
 
 :pencil2: *Draw here your state machine diagram*
