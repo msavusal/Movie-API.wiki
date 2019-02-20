@@ -117,8 +117,14 @@ You can get a maximum of 2.5 points after completing this section.
 
 |  Resource name       | Resource url | Resource description |
 |:-------------------: |:------------:|:--------------------:|
-|Resource Name 1       |              |                      |
-|Resource Name 2       |              |                      |
+|Front page|"http://127.0.0.1:8000/"|API root / Front page|
+|Users|"http://127.0.0.1:8000/users/"|                      |
+|Groups|"http://127.0.0.1:8000/groups/"|                      |
+|Reviews|"http://127.0.0.1:8000/reviews/"|                      |
+|Comments|"http://127.0.0.1:8000/comments/"|                      |
+|Actors|     "http://127.0.0.1:8000/actors/"         |                      |
+|categories|"http://127.0.0.1:8000/categories/",|                      |
+|Movies|"http://127.0.0.1:8000/movies/"|                      |
 
 
 :pencil2: *Draw here your state machine diagram*
