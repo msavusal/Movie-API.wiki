@@ -183,13 +183,13 @@ ___
 |    Actors          |        |       |         |        |          | 
 |    Categories      |        |       |         |        |          | 
 |    Movies          |        |       |         |        |          | 
-|    Users           |        |       |         |        |          | 
-|    Groups          |        |       |         |        |          | 
-|    Reviews         |        |       |         |        |          | 
-|    Comments        |        |       |         |        |          | 
-|    Actors          |        |       |         |        |          | 
-|    Categories      |        |       |         |        |          | 
-|    Movies          |        |       |         |        |          | 
+|    User           |        |       |         |        |          | 
+|    Group          |        |       |         |        |          | 
+|    Review         |        |       |         |        |          | 
+|    Comment        |        |       |         |        |          | 
+|    Actor          |        |       |         |        |          | 
+|    Category      |        |       |         |        |          | 
+|    Movie          |        |       |         |        |          | 
 
 :pencil2: *Do not forget to include the sequence diagram*
 
