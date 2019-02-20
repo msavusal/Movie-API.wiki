@@ -117,11 +117,11 @@ You can get a maximum of 2.5 points after completing this section.
 
 |  Resource name       | Resource url              | Resource description          |
 |:-------------------: |:-------------------------:|:-----------------------------:|
-|    Front page        |127.0.0.1:8000/"           |API root / Front page          |
-|    Users             |127.0.0.1:8000/users/      |                               |
-|    Groups            |127.0.0.1:8000/groups/     |                               |
-|    Reviews           |127.0.0.1:8000/reviews/    |                               |
-|    Comments          |127.0.0.1:8000/comments/   |                               |
+|    Front page        |127.0.0.1:8000/"           |  API root / Front page        |
+|    Users             |127.0.0.1:8000/users/      |  Registered users             |
+|    Groups            |127.0.0.1:8000/groups/     |  Registered groups of users   |
+|    Reviews           |127.0.0.1:8000/reviews/    |  Saved movie reviews by users |
+|    Comments          |127.0.0.1:8000/comments/   |  Saved comments by users      |
 |    Actors            |127.0.0.1:8000/actors/     |                               |
 |    Categories        |127.0.0.1:8000/categories/ |                               |
 |    Movies            |127.0.0.1:8000/movies/     |                               |
