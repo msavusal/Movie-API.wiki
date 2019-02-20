@@ -173,23 +173,23 @@ ___
 
 :pencil2: *This table might serve you as a guide*
 
-|                    | **GET**|**PUT**|**PATCH**|**POST**|**DELETE**|
-|:-----------------: |:------:|:-----:|:-------:|:------:|:--------:|
-|    Front page      |        |       |         |        |          | 
-|    Users           |        |       |         |        |          | 
-|    Groups          |        |       |         |        |          | 
-|    Reviews         |        |       |         |        |          | 
-|    Comments        |        |       |         |        |          | 
-|    Actors          |        |       |         |        |          | 
-|    Categories      |        |       |         |        |          | 
-|    Movies          |        |       |         |        |          | 
-|    User           |        |       |         |        |          | 
-|    Group          |        |       |         |        |          | 
-|    Review         |        |       |         |        |          | 
-|    Comment        |        |       |         |        |          | 
-|    Actor          |        |       |         |        |          | 
+|                  | **GET**|**PUT**|**PATCH**|**POST**|**DELETE**|
+|:---------------: |:------:|:-----:|:-------:|:------:|:--------:|
+|    Front page    |        |       |         |        |          | 
+|    Users         |        |       |         |        |          | 
+|    Groups        |        |       |         |        |          | 
+|    Reviews       |        |       |         |        |          | 
+|    Comments      |        |       |         |        |          | 
+|    Actors        |        |       |         |        |          | 
+|    Categories    |        |       |         |        |          | 
+|    Movies        |        |       |         |        |          | 
+|    User          |        |       |         |        |          | 
+|    Group         |        |       |         |        |          | 
+|    Review        |        |       |         |        |          | 
+|    Comment       |        |       |         |        |          | 
+|    Actor         |        |       |         |        |          | 
 |    Category      |        |       |         |        |          | 
-|    Movie          |        |       |         |        |          | 
+|    Movie         |        |       |         |        |          | 
 
 :pencil2: *Do not forget to include the sequence diagram*
 
