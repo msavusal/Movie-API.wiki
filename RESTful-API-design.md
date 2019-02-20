@@ -125,13 +125,13 @@ You can get a maximum of 2.5 points after completing this section.
 |   Actor list       |   /actors/                |  Actors who appear in movies  |
 |   Category list    |   /categories/            |  Descriptive Movie Categories |
 |   Movie list       |   /movies/                |  Movie resources              |
-|   User             |   /users/{id}             |  User details                 |
-|   Groups           |   /groups/{id}            |  User group details           |
-|   Reviews          |   /reviews/{id}           |  Review details               |
-|   Comments         |   /comments/{id}          |  Comment details              |
-|   Actors           |   /actors/{id}            |  Actor details                |
-|   Categories       |   /categories/{id}        |  Category details             |
-|   Movies           |   /movies/{id}            |  Movie details                |
+|   User detail      |   /users/{id}             |  User details                 |
+|   Group detail     |   /groups/{id}            |  User group details           |
+|   Review detail    |   /reviews/{id}           |  Review details               |
+|   Comment detail   |   /comments/{id}          |  Comment details              |
+|   Actor detail     |   /actors/{id}            |  Actor details                |
+|   Categor detail   |   /categories/{id}        |  Category details             |
+|   Movie detail     |   /movies/{id}            |  Movie details                |
 
 :pencil2: *Draw here your state machine diagram*
 
