@@ -130,7 +130,7 @@ You can get a maximum of 2.5 points after completing this section.
 |   Review detail    |   /reviews/{id}           |  Review details               |
 |   Comment detail   |   /comments/{id}          |  Comment details              |
 |   Actor detail     |   /actors/{id}            |  Actor details                |
-|   Categor detail   |   /categories/{id}        |  Category details             |
+|   Category detail  |   /categories/{id}        |  Category details             |
 |   Movie detail     |   /movies/{id}            |  Movie details                |
 
 :pencil2: *Draw here your state machine diagram*
