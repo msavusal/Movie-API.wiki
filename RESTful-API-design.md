@@ -117,15 +117,21 @@ You can get a maximum of 2.5 points after completing this section.
 
 |  Resource name     | Resource url              | Resource description          |
 |:-----------------: |:-------------------------:|:-----------------------------:|
-|    Front page      |127.0.0.1:8000/"           |  API root / Front page        |
-|    Users           |127.0.0.1:8000/users/      |  Registered users             |
-|    Groups          |127.0.0.1:8000/groups/     |  Registered groups of users   |
-|    Reviews         |127.0.0.1:8000/reviews/    |  Saved movie reviews by users |
-|    Comments        |127.0.0.1:8000/comments/   |  Saved comments by users      |
-|    Actors          |127.0.0.1:8000/actors/     |  Actors who appear in movies  |
-|    Categories      |127.0.0.1:8000/categories/ |  Descriptive Movie Categories |
-|    Movies          |127.0.0.1:8000/movies/     |  Movie resources              |
-
+|    Front page      |   /                       |  API root / Front page        |
+|    Users           |   /users/                 |  Registered user list         |
+|    Groups          |   /groups/                |  Registered groups list       |
+|    Reviews         |   /reviews/               |  Saved movie reviews by users |
+|    Comments        |   /comments/              |  Saved comments by users      |
+|    Actors          |   /actors/                |  Actors who appear in movies  |
+|    Categories      |   /categories/            |  Descriptive Movie Categories |
+|    Movies          |   /movies/                |  Movie resources              |
+|    Users           |   /users/<id>             |  User details                 |
+|    Groups          |   /groups/<id>            |  User group details           |
+|    Reviews         |   /reviews/<id>           |  Review details               |
+|    Comments        |   /comments/<id>          |  Comment details              |
+|    Actors          |   /actors/<id>            |  Actor details                |
+|    Categories      |   /categories/<id>        |  Category details             |
+|    Movies          |   /movies/<id>            |  Movie details                |
 
 :pencil2: *Draw here your state machine diagram*
 
