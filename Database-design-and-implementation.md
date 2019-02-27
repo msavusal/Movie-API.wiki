@@ -108,9 +108,9 @@ You can get a maximum of 3 points after completing this section.
 
 :pencil2: *The table can have the following structure*
 
-Comment model contains the comment text of made by a unique, individual user for a specific movie.
 
-**Comment**
+**Comment** Comment model contains the comment text of made by a unique, individual user for a specific movie.
+
 
 |**Name** | **Type**|**Restrictions**|**Description**|**Characteristics** | **Keys and foreign keys**|
 |:------: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
@@ -178,8 +178,10 @@ Model containing the movie information, including lnght, rating and title
 |rating|integer||Integer between 1 and 10|||
 |created|timestamp||Timestamp YYYY-MM-DD HH:MM:SS|||
 
+Intermediate model between user and group
+
 **UserGroup**
-*Intermediate model between user and group*
+
 |**Name** | **Type**|**Restrictions**|**Description**|**Characteristics** | **Keys and foreign keys**|
 |:------: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
 |id|integer|NOT NULL|Integer number|UNIQUE|PRIMARY KEY|
