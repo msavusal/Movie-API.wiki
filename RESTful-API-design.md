@@ -191,8 +191,6 @@ ___
 |    Category      |        |       |         |        |          | 
 |    Movie         |        |       |         |        |          | 
 
-:pencil2: *Do not forget to include the sequence diagram*
-
 ## API design
 
 ---
