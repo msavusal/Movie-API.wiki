@@ -142,6 +142,8 @@ Model that describes the different categories
 |name|string(100)||Category name|||
 |created|timestamp||Timestamp YYYY-MM-DD HH:MM:SS|||
 
+Model containing user profile information
+
 **User**
 
 |**Name** | **Type**|**Restrictions**|**Description**|**Characteristics** | **Keys and foreign keys**|
@@ -149,6 +151,8 @@ Model that describes the different categories
 |id|integer|NOT NULL|Integer number|UNIQUE|PRIMARY KEY|
 |name|string(100)||User name|||
 |created|timestamp||Timestamp YYYY-MM-DD HH:MM:SS|||
+
+Review model contains the review text and rating made by a unique, individual user for a specific movie 
 
 **Review**
 
@@ -161,6 +165,8 @@ Model that describes the different categories
 |rating|integer||Integer between 1 and 10|||
 |created|timestamp||Timestamp YYYY-MM-DD HH:MM:SS|||
 
+Model containing the movie information, including lnght, rating and title
+
 **Movie**
 
 |**Name** | **Type**|**Restrictions**|**Description**|**Characteristics** | **Keys and foreign keys**|
@@ -171,6 +177,8 @@ Model that describes the different categories
 |rating|integer||Integer between 1 and 10|||
 |created|timestamp||Timestamp YYYY-MM-DD HH:MM:SS|||
 
+Intermediate model between user and group 
+
 **UserGroup**
 
 |**Name** | **Type**|**Restrictions**|**Description**|**Characteristics** | **Keys and foreign keys**|
@@ -179,6 +187,8 @@ Model that describes the different categories
 |user_id|integer|NOT NULL|User ID key|UNIQUE|FOREIGN KEY|
 |group_id|integer|NOT NULL|Group ID key|UNIQUE|FOREIGN KEY|
 |created|timestamp||Timestamp YYYY-MM-DD HH:MM:SS|||
+
+Model containing actor information, name first name and last name
 
 **Actor**
 
@@ -189,6 +199,8 @@ Model that describes the different categories
 |name|string(100)||Actor name|||
 |created|timestamp||Timestamp YYYY-MM-DD HH:MM:SS|||
 
+Intermediate model between movie and actor
+
 **MovieActor**
 
 |**Name** | **Type**|**Restrictions**|**Description**|**Characteristics** | **Keys and foreign keys**|
@@ -197,6 +209,8 @@ Model that describes the different categories
 |actor_id|integer|NOT NULL|Actor ID key|UNIQUE|FOREIGN KEY|
 |movie_id|integer|NOT NULL|Movie ID key|UNIQUE|FOREIGN KEY|
 |created|timestamp||Timestamp YYYY-MM-DD HH:MM:SS|||
+
+Model containing information on trailer
 
 **Trailer**
 
@@ -207,6 +221,8 @@ Model that describes the different categories
 |movie_id|integer|NOT NULL|Movie ID key|UNIQUE|FOREIGN KEY|
 |video_path|text(500)||Text url path of video|||
 |created|timestamp||Timestamp YYYY-MM-DD HH:MM:SS|||
+
+Model containing information on group, including if group is an admin group
 
 **Group**
 
