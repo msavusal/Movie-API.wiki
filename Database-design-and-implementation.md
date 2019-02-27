@@ -151,6 +151,7 @@ Model containing user profile information
 |id|integer|NOT NULL|Integer number|UNIQUE|PRIMARY KEY|
 |name|string(100)||User name|||
 |created|timestamp||Timestamp YYYY-MM-DD HH:MM:SS|||
+|email|string(100)||User account email|||
 
 Review model contains the review text and rating made by a unique, individual user for a specific movie 
 
