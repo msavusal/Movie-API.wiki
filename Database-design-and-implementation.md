@@ -122,9 +122,11 @@ Comment model contains the comment text of made by a unique, individual user for
 |timestamp|string(30)||String of characters (max display size 30)|||
 |created|timestamp||Timestamp YYYY-MM-DD HH:MM:SS||||
 
-Intermediate model between movie model and category model
+
 
 **MovieCategory**
+
+Intermediate model between movie model and category model
 
 |**Name** | **Type**|**Restrictions**|**Description**|**Characteristics** | **Keys and foreign keys**|
 |:------: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
@@ -133,9 +135,11 @@ Intermediate model between movie model and category model
 |category_id|integer|NOT NULL|Category ID Key|UNIQUE|FOREIGN KEY|
 |created|timestamp||Timestamp YYYY-MM-DD HH:MM:SS|||
 
-Model that describes the different categories 
+
 
 **Category**
+
+Model that describes the different categories 
 
 |**Name** | **Type**|**Restrictions**|**Description**|**Characteristics** | **Keys and foreign keys**|
 |:------: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
@@ -143,9 +147,11 @@ Model that describes the different categories
 |name|string(100)||Category name|||
 |created|timestamp||Timestamp YYYY-MM-DD HH:MM:SS|||
 
-Model containing user profile information
+
 
 **User**
+
+Model containing user profile information
 
 |**Name** | **Type**|**Restrictions**|**Description**|**Characteristics** | **Keys and foreign keys**|
 |:------: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
@@ -154,9 +160,11 @@ Model containing user profile information
 |created|timestamp||Timestamp YYYY-MM-DD HH:MM:SS|||
 |email|string(100)||User account email|||
 
-Review model contains the review text and rating made by a unique, individual user for a specific movie 
+
 
 **Review**
+
+Review model contains the review text and rating made by a unique, individual user for a specific movie 
 
 |**Name** | **Type**|**Restrictions**|**Description**|**Characteristics** | **Keys and foreign keys**|
 |:------: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
@@ -167,9 +175,11 @@ Review model contains the review text and rating made by a unique, individual us
 |rating|integer||Integer between 1 and 10|||
 |created|timestamp||Timestamp YYYY-MM-DD HH:MM:SS|||
 
-Model containing the movie information, including lnght, rating and title
+
 
 **Movie**
+
+Model containing the movie information, including lnght, rating and title
 
 |**Name** | **Type**|**Restrictions**|**Description**|**Characteristics** | **Keys and foreign keys**|
 |:------: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
@@ -179,9 +189,11 @@ Model containing the movie information, including lnght, rating and title
 |rating|integer||Integer between 1 and 10|||
 |created|timestamp||Timestamp YYYY-MM-DD HH:MM:SS|||
 
-Intermediate model between user and group
+
 
 **UserGroup**
+
+Intermediate model between user and group
 
 |**Name** | **Type**|**Restrictions**|**Description**|**Characteristics** | **Keys and foreign keys**|
 |:------: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
@@ -190,9 +202,11 @@ Intermediate model between user and group
 |group_id|integer|NOT NULL|Group ID key|UNIQUE|FOREIGN KEY|
 |created|timestamp||Timestamp YYYY-MM-DD HH:MM:SS|||
 
-Model containing actor information, name first name and last name
+
 
 **Actor**
+
+Model containing actor information, name first name and last name
 
 |**Name** | **Type**|**Restrictions**|**Description**|**Characteristics** | **Keys and foreign keys**|
 |:------: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
@@ -201,9 +215,11 @@ Model containing actor information, name first name and last name
 |name|string(100)||Actor name|||
 |created|timestamp||Timestamp YYYY-MM-DD HH:MM:SS|||
 
-Intermediate model between movie and actor
+
 
 **MovieActor**
+
+Intermediate model between movie and actor
 
 |**Name** | **Type**|**Restrictions**|**Description**|**Characteristics** | **Keys and foreign keys**|
 |:------: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
@@ -212,9 +228,11 @@ Intermediate model between movie and actor
 |movie_id|integer|NOT NULL|Movie ID key|UNIQUE|FOREIGN KEY|
 |created|timestamp||Timestamp YYYY-MM-DD HH:MM:SS|||
 
-Model containing information on trailer
+
 
 **Trailer**
+
+Model containing information on trailer
 
 |**Name** | **Type**|**Restrictions**|**Description**|**Characteristics** | **Keys and foreign keys**|
 |:------: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
@@ -224,9 +242,10 @@ Model containing information on trailer
 |video_path|text(500)||Text url path of video|||
 |created|timestamp||Timestamp YYYY-MM-DD HH:MM:SS|||
 
-Model containing information on group, including if group is an admin group
 
 **Group**
+
+Model containing information on group, including if group is an admin group
 
 |**Name** | **Type**|**Restrictions**|**Description**|**Characteristics** | **Keys and foreign keys**|
 |:------: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
