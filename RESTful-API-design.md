@@ -187,9 +187,9 @@ ___
 |    Group         |    Get group    |   Update group    |    Update group with partial information     |        |     Delete group     | 
 |    Review        |    Get review    |   Update review    |    Update review with partial information     |        |     Delete review     | 
 |    Comment       |    Get comment    |   Update comment    |    Update comment with partial information     |        |     Delete comment     | 
-|    Actor         |    Get actor    |   Update actor    |         |        |     x     | 
-|    Category      |    x    |   x    |    x     |        |     x     | 
-|    Movie         |    x    |   x    |    x     |        |     x     | 
+|    Actor         |    Get actor    |   Update actor    |         |        |     Delete actor     | 
+|    Category      |    Get category    |   Update category    |    Update category with partial information     |        |     Delete category     | 
+|    Movie         |    Get movie    |   Update movie    |    Update movie with partial information     |        |     Delete movie     | 
 
 ## API design
 
