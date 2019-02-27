@@ -175,19 +175,19 @@ ___
 
 |                  | **GET**|**PUT**|**PATCH**|**POST**|**DELETE**|
 |:---------------: |:------:|:-----:|:-------:|:------:|:--------:|
-|    Front page    |    x    |       |         |        |          | 
-|    Users         |    x    |       |         |    x    |          | 
-|    Groups        |    x    |       |         |    x    |          | 
-|    Reviews       |    x    |       |         |    x    |          | 
-|    Comments      |    x    |       |         |    x    |          | 
-|    Actors        |    x    |       |         |    x    |          | 
-|    Categories    |    x    |       |         |    x    |          | 
-|    Movies        |    x    |       |         |    x    |          | 
-|    User          |    x    |   x    |    x     |        |     x     | 
-|    Group         |    x    |   x    |    x     |        |     x     | 
-|    Review        |    x    |   x    |    x     |        |     x     | 
-|    Comment       |    x    |   x    |    x     |        |     x     | 
-|    Actor         |    x    |   x    |    x     |        |     x     | 
+|    Front page    |   Get list of all model lists    |       |         |        |          | 
+|    Users         |    Get list of all users    |       |         |    Post a new user    |          | 
+|    Groups        |    Get list of all groups    |       |         |    Post a new group    |          | 
+|    Reviews       |    Get list of all reviews    |       |         |    Post a new review    |          | 
+|    Comments      |    Get list of all comments    |       |         |    Post a new comment    |          | 
+|    Actors        |    Get list of all actors    |       |         |    Post a new actor    |          | 
+|    Categories    |    Get list of all categories    |       |         |    Post a new category    |          | 
+|    Movies        |    Get list of all movies    |       |         |    Post a new movie    |          | 
+|    User          |    Get list of all users    |   Update user    |    Update user with partial information     |        |     Delete user     | 
+|    Group         |    Get group    |   Update group    |    Update group with partial information     |        |     Delete group     | 
+|    Review        |    Get review    |   Update review    |    Update review with partial information     |        |     Delete review     | 
+|    Comment       |    Get comment    |   Update comment    |    Update comment with partial information     |        |     Delete comment     | 
+|    Actor         |    Get actor    |   Update actor    |         |        |     x     | 
 |    Category      |    x    |   x    |    x     |        |     x     | 
 |    Movie         |    x    |   x    |    x     |        |     x     | 
 
