@@ -108,8 +108,10 @@ You can get a maximum of 3 points after completing this section.
 
 :pencil2: *The table can have the following structure*
 
-**Comment**
 Comment model contains the comment text of made by a unique, individual user for a specific movie.
+
+**Comment**
+
 |**Name** | **Type**|**Restrictions**|**Description**|**Characteristics** | **Keys and foreign keys**|
 |:------: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
 |id|integer|NOT NULL|Integer number|UNIQUE|PRIMARY KEY|
@@ -119,8 +121,8 @@ Comment model contains the comment text of made by a unique, individual user for
 |timestamp|string(30)||String of characters (max display size 30)|||
 |created|timestamp||Timestamp YYYY-MM-DD HH:MM:SS||||
 
-**MovieCategory**
 Intermediate model between movie model and category model
+**MovieCategory**
 |**Name** | **Type**|**Restrictions**|**Description**|**Characteristics** | **Keys and foreign keys**|
 |:------: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
 |id|integer|NOT NULL|Integer number|UNIQUE|PRIMARY KEY|
@@ -128,8 +130,10 @@ Intermediate model between movie model and category model
 |category_id|integer|NOT NULL|Category ID Key|UNIQUE|FOREIGN KEY|
 |created|timestamp||Timestamp YYYY-MM-DD HH:MM:SS|||
 
-**Category**
 Model that describes the different categories 
+
+**Category**
+
 |**Name** | **Type**|**Restrictions**|**Description**|**Characteristics** | **Keys and foreign keys**|
 |:------: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
 |id|integer|NOT NULL|Integer number|UNIQUE|PRIMARY KEY|
