@@ -183,7 +183,7 @@ ___
 |    Actors        |    Get list of all actors    |       |         |    Post a new actor    |          | 
 |    Categories    |    Get list of all categories    |       |         |    Post a new category    |          | 
 |    Movies        |    Get list of all movies    |       |         |    Post a new movie    |          | 
-|    User          |    Get list of all users    |   Update user    |    Update user with partial information     |        |     Delete user     | 
+|    User          |    Get user    |   Update user    |    Update user with partial information     |        |     Delete user     | 
 |    Group         |    Get group    |   Update group    |    Update group with partial information     |        |     Delete group     | 
 |    Review        |    Get review    |   Update review    |    Update review with partial information     |        |     Delete review     | 
 |    Comment       |    Get comment    |   Update comment    |    Update comment with partial information     |        |     Delete comment     | 
