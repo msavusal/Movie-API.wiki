@@ -134,7 +134,7 @@ You can get a maximum of 2.5 points after completing this section.
 |   Movie detail     |   /movies/{id}            |  Movie details                |
 
 :pencil2: *Draw here your state machine diagram*
-
+![State Diagram](https://raw.githubusercontent.com/wiki/msavusal/Movie-API/uploads/state_diagram.png)
 
 
 ## Uniform interface
