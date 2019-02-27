@@ -109,7 +109,7 @@ You can get a maximum of 3 points after completing this section.
 :pencil2: *The table can have the following structure*
 
 **Comment**
-
+Comment model contains the comment text of made by a unique, individual user for a specific movie.
 |**Name** | **Type**|**Restrictions**|**Description**|**Characteristics** | **Keys and foreign keys**|
 |:------: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
 |id|integer|NOT NULL|Integer number|UNIQUE|PRIMARY KEY|
@@ -120,7 +120,7 @@ You can get a maximum of 3 points after completing this section.
 |created|timestamp||Timestamp YYYY-MM-DD HH:MM:SS||||
 
 **MovieCategory**
-
+Intermediate model between movie model and category model
 |**Name** | **Type**|**Restrictions**|**Description**|**Characteristics** | **Keys and foreign keys**|
 |:------: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
 |id|integer|NOT NULL|Integer number|UNIQUE|PRIMARY KEY|
@@ -129,7 +129,7 @@ You can get a maximum of 3 points after completing this section.
 |created|timestamp||Timestamp YYYY-MM-DD HH:MM:SS|||
 
 **Category**
-
+Model that describes the different categories 
 |**Name** | **Type**|**Restrictions**|**Description**|**Characteristics** | **Keys and foreign keys**|
 |:------: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
 |id|integer|NOT NULL|Integer number|UNIQUE|PRIMARY KEY|
