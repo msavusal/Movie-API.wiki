@@ -111,6 +111,7 @@ You can get a maximum of 3 points after completing this section.
 Comment model contains the comment text of made by a unique, individual user for a specific movie.
 
 **Comment**
+
 |**Name** | **Type**|**Restrictions**|**Description**|**Characteristics** | **Keys and foreign keys**|
 |:------: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
 |id|integer|NOT NULL|Integer number|UNIQUE|PRIMARY KEY|
@@ -123,6 +124,7 @@ Comment model contains the comment text of made by a unique, individual user for
 Intermediate model between movie model and category model
 
 **MovieCategory**
+
 |**Name** | **Type**|**Restrictions**|**Description**|**Characteristics** | **Keys and foreign keys**|
 |:------: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
 |id|integer|NOT NULL|Integer number|UNIQUE|PRIMARY KEY|
@@ -133,6 +135,7 @@ Intermediate model between movie model and category model
 Model that describes the different categories 
 
 **Category**
+
 |**Name** | **Type**|**Restrictions**|**Description**|**Characteristics** | **Keys and foreign keys**|
 |:------: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
 |id|integer|NOT NULL|Integer number|UNIQUE|PRIMARY KEY|
@@ -140,6 +143,7 @@ Model that describes the different categories
 |created|timestamp||Timestamp YYYY-MM-DD HH:MM:SS|||
 
 **User**
+
 |**Name** | **Type**|**Restrictions**|**Description**|**Characteristics** | **Keys and foreign keys**|
 |:------: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
 |id|integer|NOT NULL|Integer number|UNIQUE|PRIMARY KEY|
