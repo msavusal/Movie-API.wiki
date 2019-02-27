@@ -178,10 +178,8 @@ Model containing the movie information, including lnght, rating and title
 |rating|integer||Integer between 1 and 10|||
 |created|timestamp||Timestamp YYYY-MM-DD HH:MM:SS|||
 
-Intermediate model between user and group 
-
 **UserGroup**
-
+*Intermediate model between user and group*
 |**Name** | **Type**|**Restrictions**|**Description**|**Characteristics** | **Keys and foreign keys**|
 |:------: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
 |id|integer|NOT NULL|Integer number|UNIQUE|PRIMARY KEY|
