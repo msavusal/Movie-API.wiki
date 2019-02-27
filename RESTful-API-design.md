@@ -175,21 +175,21 @@ ___
 
 |                  | **GET**|**PUT**|**PATCH**|**POST**|**DELETE**|
 |:---------------: |:------:|:-----:|:-------:|:------:|:--------:|
-|    Front page    |        |       |         |        |          | 
-|    Users         |        |       |         |        |          | 
-|    Groups        |        |       |         |        |          | 
-|    Reviews       |        |       |         |        |          | 
-|    Comments      |        |       |         |        |          | 
-|    Actors        |        |       |         |        |          | 
-|    Categories    |        |       |         |        |          | 
-|    Movies        |        |       |         |        |          | 
-|    User          |        |       |         |        |          | 
-|    Group         |        |       |         |        |          | 
-|    Review        |        |       |         |        |          | 
-|    Comment       |        |       |         |        |          | 
-|    Actor         |        |       |         |        |          | 
-|    Category      |        |       |         |        |          | 
-|    Movie         |        |       |         |        |          | 
+|    Front page    |    x    |       |         |        |          | 
+|    Users         |    x    |       |         |    x    |          | 
+|    Groups        |    x    |       |         |    x    |          | 
+|    Reviews       |    x    |       |         |    x    |          | 
+|    Comments      |    x    |       |         |    x    |          | 
+|    Actors        |    x    |       |         |    x    |          | 
+|    Categories    |    x    |       |         |    x    |          | 
+|    Movies        |    x    |       |         |    x    |          | 
+|    User          |    x    |   x    |    x     |        |     x     | 
+|    Group         |    x    |   x    |    x     |        |     x     | 
+|    Review        |    x    |   x    |    x     |        |     x     | 
+|    Comment       |    x    |   x    |    x     |        |     x     | 
+|    Actor         |    x    |   x    |    x     |        |     x     | 
+|    Category      |    x    |   x    |    x     |        |     x     | 
+|    Movie         |    x    |   x    |    x     |        |     x     | 
 
 ## API design
 
