@@ -333,8 +333,8 @@ Our service can be considered connected, since all of our resources are linked t
 ## Resources allocation
 |**Task** | **Student**|**Estimated time**|
 |:------: |:----------:|:----------------:|
-|Resources and relations, RESTful API design|Jaakko|20h| 
-|Resources and relations, Uniform interface|Markus|15h| 
-|Resources and relations, REST conformance|Tuomas|15h| 
+|Resources and relations, RESTful API design|Jaakko Seppänen|20h| 
+|Resources and relations, Uniform interface|Markus Savusalo|15h| 
+|Resources and relations, REST conformance|Tuomas Savusalo|15h| 
 |||| 
 |||| 
