@@ -326,13 +326,15 @@ If client application needs to be a stateful application for the end user, where
 
 <strong>Connectedness</strong>
 
-Connectedness in RESTful services representations are hypermedia documents. These are documents that contain not just data, but links to other resources. The server guides the client’s path by serving “hypermedia”: links and forms inside hypertext representations. The server sends the client guidelines about which states are near the current one. The quality of having links is called “connectedness”. Resources should link to each other in their representations. Hence, why the human web is easy to use because it is well connected. For instance, Amazon S3 is a RESTful web service that is addressable and stateless, but not connected. S3 never includes URIs.
+Connectedness as a REST principle is considered to be the state of all resources being conne  service representations are hypermedia documents. These are documents that contain not just data, but links to other resources. The server guides the client’s path by serving “hypermedia”: links and forms inside hypertext representations. The server sends the client guidelines about which states are near the current one. The quality of having links is called “connectedness”. Resources should link to each other in their representations. Hence, why the human web is easy to use because it is well connected. For instance, Amazon S3 is a RESTful web service that is addressable and stateless, but not connected, since S3 never includes URIs.
+
+Our service can be considered connected, since all of our resources are linked through hypermedia in the form of links and forms in the representations
 
 ## Resources allocation
 |**Task** | **Student**|**Estimated time**|
 |:------: |:----------:|:----------------:|
-|||| 
-|||| 
-|||| 
+||Jaakko|15h| 
+||Markus|15h| 
+||Tuomas|15h| 
 |||| 
 |||| 
