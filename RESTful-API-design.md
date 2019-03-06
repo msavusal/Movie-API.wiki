@@ -308,26 +308,23 @@ You can get a maximum of 8 points in this section:
 </details>
 
 ---
-#Addressability,
+<strong>Addressability</strong>
 According to resource-oriented architecture literature, the “key abstraction” of information and data in REST is the concept of a resource, and that each resource must be addressable via an URI. An application is considered addressable if objects and resources in a system are reachable through a unique identifier. These unique identifiers are called Uniform Resource identifiers (URIs), and an application that conforms to the princinciple of addressability has a URI for every piece of information it capable of serving. 
 
 Our API is addressable, because we provide a logical and clear hierarchy for accessing all of our resources. For example the profile of a single unique user can be accessed through a URL address in the form of a path “/users/{id}”. All of our resources are exposed via real URLs and they are not hidden or only accessible through specific instructions.
 
-#Uniform interface
+<strong>Uniform interface</strong>
 The basic idea of the uniform interface principle in REST is that resources are manipulated with a small set of well-defined methods and operations. These are the methods of the application protocol used to distribute services. There are no “action” parameters in the URI and the system uses only the methods of HTTP for services. HTTP has a small, fixed set of operational methods. Each method has a specific purpose and meaning. GET and HEAD requests are requests for information, where GET requests are answered with a header and a representation. With HEAD only headers are sent in response. PUT requests manipulate data to try and change a resource to match the representation sent by the client with their PUT request. DELETE request is a request by the client that the resource should no longer exist. a POST request is the opposite of DELETE, where a the client attempts to create a new resource from an existing one. A POST request can also be used to append to an existing resource. Other HTTP requests exist, but these five are the ones most prominent in REST literature.  
 
 Our API has a uniform interface, because our resources are manipulated with a few simple HTTP requests. These requests are: GET, PUT, PATCH, POST and DELETE. GET requests are used by the client to fetch resources, for example to fetch a list of movies. PUT and PATCH are used to update existing resources, for example to edit a comment or a review. POST request is used to create new resources, such as adding new actors or movies. DELETE request is used to remove resources. 
 
-#Statelessness
+<strong>Statelessness</strong>
 Client-server interaction is considered stateless if the server does not log or store client made requests, history or session. The server treats each and every request as new.When new resources that require a related user are created this information is handled on client side and does not require any interaction from the server. The server does not log or store user request information. 
 
 If client application needs to be a stateful application for the end user, where user logs in once and do other authorized operations thereafter, then each request from the client should contain all the information necessary to service the request – including authentication and authorization details. No client context shall be stored on the server between requests. The client is responsible for managing the state of the application.
 
-#Connectedness
+<strong>Connectedness</strong>
 Connectedness RESTful services representations are hypermedia documents. These are documents that contain not just data, but links to other resources. The server guides the client’s path by serving “hypermedia”: links and forms inside hypertext representations. The server sends the client guidelines about which states are near the current one. The quality of having links is called “connectedness”. Resources should link to each other in their representations. Hence, why the human web is easy to use because it is well connected. For instance, Amazon S3 is a RESTful web service that is addressable and stateless, but not connected. S3 never includes URIs.
-
-
-
 
 ## Resources allocation
 |**Task** | **Student**|**Estimated time**|
