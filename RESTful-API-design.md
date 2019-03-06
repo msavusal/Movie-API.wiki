@@ -113,8 +113,6 @@ You can get a maximum of 2.5 points after completing this section.
 
 ---
 
-:pencil2: *This table might serve you as a guide*
-
 |  Resource name     | Resource url              | Resource description          |
 |:-----------------: |:-------------------------:|:-----------------------------:|
 |   Front page       |   /                       |  API root / Front page        |
