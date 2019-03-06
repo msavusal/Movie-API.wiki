@@ -325,9 +325,9 @@ If client application needs to be a stateful application for the end user, where
 
 <strong>Connectedness</strong>
 
-Connectedness as a REST principle is considered to be the state of all resources being connected. Resources are connected RESTful service representations are hypermedia documents. These are documents that contain not just data, but links to other resources. The server guides the client’s path by serving “hypermedia”: links and forms inside hypertext representations. The server sends the client guidelines about which states are near the current one. The quality of having links is called “connectedness”. Resources should link to each other in their representations. Hence, why the human web is easy to use because it is well connected. For instance, Amazon S3 is a RESTful web service that is addressable and stateless, but not connected, since S3 never includes URIs.
+Connectedness as a REST principle is considered to be the state of all resources being connected in some way. With hypermedia acting as the engine of the web application (HATEOAS), the server guides the client’s path by serving “hypermedia”: links and forms inside hypertext representations. The server sends the client guidelines about which states are near the current one. In addition to resources being connected, the quality of having links can be called “connectedness”. Resources should link to each other in their representations.
 
-Our service can be considered connected, because all of our resources are linked through hypermedia in the form of links and forms in the representations. The client can make a path through our application by following links and filling in comment boxes and forms. The client does not have to "construct" the URl by themselves to use our service. 
+Our service can be considered to have the quality of "connectedness", because all of our resources are linked through hypermedia in the form of links or forms in the representations. The client can make a path through our application by following links and filling in comment boxes and forms. The client does not have to "construct" the URl by themselves to use our service.
 
 ## Resources allocation
 |**Task** | **Student**|**Estimated time**|
