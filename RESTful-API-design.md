@@ -175,23 +175,29 @@ You can get a maximum of 1 points after completing this section.
 ___
 
 
-|                  | **GET**|**PUT**|**PATCH**|**POST**|**DELETE**|
-|:---------------: |:------:|:-----:|:-------:|:------:|:--------:|
-|    Front page   |Get list of all model lists    |       |         |        |          | 
-|    Users        |Get list of all users||         |    Post a new user    |          | 
-|    Groups       |Get list of all groups||         |    Post a new group    |          | 
-|    Reviews      |Get list of all reviews||         |    Post a new review    |          | 
-|    Comments     |Get list of all comments||         |    Post a new comment    |          | 
-|    Actors       |Get list of all actors||         |    Post a new actor    |          | 
-|    Categories   |Get list of all categories||         |    Post a new category    |          | 
-|    Movies       |Get list of all movies||         |    Post a new movie    |          | 
-|    User         |Get user|Update user|Update user with partial information     |        |     Delete user     | 
-|    Group        |Get group|Update group|Update group with partial information     |        |     Delete group     | 
-|    Review       |Get review|Update review|Update review with partial information|        |     Delete review     | 
-|    Comment      |Get comment|Update comment|Update comment with partial information||Delete comment| 
-|    Actor        |Get actor|Update actor||        |     Delete actor     | 
-|    Category     |Get category|Update category|Update category with partial information||Delete category| 
-|    Movie        |Get movie|Update movie|Update movie with partial information|        |     Delete movie     | 
+|                 | **GET**|**PUT**|**PATCH**|**POST**|**DELETE**|
+|:---------------:|:------:|:-----:|:-------:|:------:|:--------:|
+| Front page      | Get list of all model lists | | | | | 
+| User list       | Get list of all users| | | Post a new user | |
+| User detail     | Get user details | Update user | Update user with partial information | | Delete user |
+| User reviews    | Get list of user reviews | | | | |
+| User comments   | Get list of user comments | | | | |
+| User actors     | Get list of user added actors | | | | |
+| Movie list      | Get list of all movies | | | Post a new movie | | 
+| Movie detail    | Get movie | Update movie | Update movie with partial information | | Delete movie | 
+| Movie actors    | Get list of actors in the movie | | | | |
+| Movie categories| Get list of categories in the movie | | | | |
+| Review list     | Get list of all reviews | | | Post a new review | | 
+| Review detail   | Get review | Update review | Update review with partial information | | Delete review | 
+| Comment list    | Get list of all comments | | | Post a new comment | | 
+| Comment detail  | Get comment | Update comment | Update comment with partial information | | Delete comment | 
+| Group list      | Get list of all groups| | | Post a new group | | 
+| Group detail    | Get group | Update group | Update group with partial information | | Delete group | 
+| Actor list      | Get list of all actors| | | Post a new actor | | 
+| Actor detail    | Get actor | Update actor | | | Delete actor | 
+| Category list   | Get list of all categories| | | Post a new category | | 
+| Category detail | Get category | Update category | Update category with partial information | | Delete category | 
+
 
 ## API design
 
