@@ -173,21 +173,21 @@ ___
 
 |                  | **GET**|**PUT**|**PATCH**|**POST**|**DELETE**|
 |:---------------: |:------:|:-----:|:-------:|:------:|:--------:|
-|    Front page    |   Get list of all model lists    |       |         |        |          | 
-|    Users         |    Get list of all users    |       |         |    Post a new user    |          | 
-|    Groups        |    Get list of all groups    |       |         |    Post a new group    |          | 
-|    Reviews       |    Get list of all reviews    |       |         |    Post a new review    |          | 
-|    Comments      |    Get list of all comments    |       |         |    Post a new comment    |          | 
-|    Actors        |    Get list of all actors    |       |         |    Post a new actor    |          | 
-|    Categories    |    Get list of all categories    |       |         |    Post a new category    |          | 
-|    Movies        |    Get list of all movies    |       |         |    Post a new movie    |          | 
-|    User          |    Get user    |   Update user    |    Update user with partial information     |        |     Delete user     | 
-|    Group         |    Get group    |   Update group    |    Update group with partial information     |        |     Delete group     | 
-|    Review        |    Get review    |   Update review    |    Update review with partial information     |        |     Delete review     | 
-|    Comment       |    Get comment    |   Update comment    |    Update comment with partial information     |        |     Delete comment     | 
-|    Actor         |    Get actor    |   Update actor    |         |        |     Delete actor     | 
-|    Category      |    Get category    |   Update category    |    Update category with partial information     |        |     Delete category     | 
-|    Movie         |    Get movie    |   Update movie    |    Update movie with partial information     |        |     Delete movie     | 
+|    Front page   |Get list of all model lists    |       |         |        |          | 
+|    Users        |Get list of all users||         |    Post a new user    |          | 
+|    Groups       |Get list of all groups||         |    Post a new group    |          | 
+|    Reviews      |Get list of all reviews||         |    Post a new review    |          | 
+|    Comments     |Get list of all comments||         |    Post a new comment    |          | 
+|    Actors       |Get list of all actors||         |    Post a new actor    |          | 
+|    Categories   |Get list of all categories||         |    Post a new category    |          | 
+|    Movies       |Get list of all movies||         |    Post a new movie    |          | 
+|    User         |Get user|Update user|Update user with partial information     |        |     Delete user     | 
+|    Group        |Get group|Update group|Update group with partial information     |        |     Delete group     | 
+|    Review       |Get review|Update review|Update review with partial information|        |     Delete review     | 
+|    Comment      |Get comment|Update comment|Update comment with partial information||Delete comment| 
+|    Actor        |Get actor|Update actor||        |     Delete actor     | 
+|    Category     |Get category|Update category|Update category with partial information||Delete category| 
+|    Movie        |Get movie|Update movie|Update movie with partial information|        |     Delete movie     | 
 
 ## API design
 
@@ -333,7 +333,7 @@ Our service can be considered connected, since all of our resources are linked t
 ## Resources allocation
 |**Task** | **Student**|**Estimated time**|
 |:------: |:----------:|:----------------:|
-||Jaakko|15h| 
+|Resources and relations|Jaakko|15h| 
 ||Markus|15h| 
 ||Tuomas|15h| 
 |||| 
