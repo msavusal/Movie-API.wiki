@@ -169,7 +169,6 @@ You can get a maximum of 1 points after completing this section.
 
 ___
 
-:pencil2: *This table might serve you as a guide*
 
 |                  | **GET**|**PUT**|**PATCH**|**POST**|**DELETE**|
 |:---------------: |:------:|:-----:|:-------:|:------:|:--------:|
