@@ -113,23 +113,28 @@ You can get a maximum of 2.5 points after completing this section.
 
 ---
 
-|  Resource name     | Resource url              | Resource description          |
-|:-----------------: |:-------------------------:|:-----------------------------:|
-|   Front page       |   /                       |  API root / Front page        |
-|   User list        |   /users/                 |  Registered user list         |
-|   Group list       |   /groups/                |  Registered groups list       |
-|   Review list      |   /reviews/               |  Saved movie reviews by users |
-|   Comment list     |   /comments/              |  Saved comments by users      |
-|   Actor list       |   /actors/                |  Actors who appear in movies  |
-|   Category list    |   /categories/            |  Descriptive Movie Categories |
-|   Movie list       |   /movies/                |  Movie resources              |
-|   User detail      |   /users/{id}             |  User details                 |
-|   Group detail     |   /groups/{id}            |  User group details           |
-|   Review detail    |   /reviews/{id}           |  Review details               |
-|   Comment detail   |   /comments/{id}          |  Comment details              |
-|   Actor detail     |   /actors/{id}            |  Actor details                |
-|   Category detail  |   /categories/{id}        |  Category details             |
-|   Movie detail     |   /movies/{id}            |  Movie details                |
+|  Resource name     | Resource url                         | Resource description                     |
+|:-----------------: |:------------------------------------:|:----------------------------------------:|
+|   Front page       |   /                                  |  List of available model-lists           |
+|   User list        |   /users/                            |  Registered user list                    |
+|   User detail      |   /users/{id}                        |  User details                            |
+|   User reviews     |   /users/{id}/reviews/               |  List of reviews from specific user      |
+|   User comments    |   /users/{id}/comments/              |  List of comments from specific user     |
+|   User actors      |   /users/{id}/actors/                |  List of added actors from specific user |
+|   Movie list       |   /movies/                           |  Movie resources                         |
+|   Movie detail     |   /movies/{id}                       |  Movie details                           |
+|   Movie actors     |   /movies/{id}/actors/               |  List of actors in the movie             |
+|   Movie categories |   /movies/{id}/categories/           |  List of categories in the movie         |
+|   Review list      |   /movies/{id}/reviews/              |  List of specific movie reviews          |
+|   Review detail    |   /movies/{id}/reviews/{id}          |  Review details from specific movie      |
+|   Comment list     |   /movies/{id}/comments/             |  List of specific movie comments         |
+|   Comment detail   |   /movies/{id}/comments/{id}         |  Comment details from specific movie     |
+|   Group list       |   /groups/                           |  Registered groups list                  |
+|   Group detail     |   /groups/{id}                       |  User group details                      |
+|   Actor list       |   /actors/                           |  Actors who appear in movies             |
+|   Actor detail     |   /actors/{id}                       |  Actor details                           |
+|   Category list    |   /categories/                       |  Descriptive Movie Categories            |
+|   Category detail  |   /categories/{id}                   |  Category details                        |
 
 :pencil2: *Draw here your state machine diagram*
 ![State Diagram](https://raw.githubusercontent.com/wiki/msavusal/Movie-API/uploads/state_diagram.png)
