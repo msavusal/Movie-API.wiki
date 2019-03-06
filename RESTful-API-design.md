@@ -184,20 +184,19 @@ ___
 | User comments   | Get list of user comments | | | | |
 | User actors     | Get list of user added actors | | | | |
 | Movie list      | Get list of all movies | | | Post a new movie | | 
-| Movie detail    | Get movie | Update movie | Update movie with partial information | | Delete movie | 
+| Movie detail    | Get movie details | Update movie | Update movie with partial information | | Delete movie | 
 | Movie actors    | Get list of actors in the movie | | | | |
 | Movie categories| Get list of categories in the movie | | | | |
 | Review list     | Get list of all reviews | | | Post a new review | | 
-| Review detail   | Get review | Update review | Update review with partial information | | Delete review | 
+| Review detail   | Get review details | Update review | Update review with partial information | | Delete review | 
 | Comment list    | Get list of all comments | | | Post a new comment | | 
-| Comment detail  | Get comment | Update comment | Update comment with partial information | | Delete comment | 
+| Comment detail  | Get comment details | Update comment | Update comment with partial information | | Delete comment | 
 | Group list      | Get list of all groups| | | Post a new group | | 
-| Group detail    | Get group | Update group | Update group with partial information | | Delete group | 
+| Group detail    | Get group  details | Update group | Update group with partial information | | Delete group | 
 | Actor list      | Get list of all actors| | | Post a new actor | | 
-| Actor detail    | Get actor | Update actor | | | Delete actor | 
+| Actor detail    | Get actor details | Update actor | | | Delete actor | 
 | Category list   | Get list of all categories| | | Post a new category | | 
-| Category detail | Get category | Update category | Update category with partial information | | Delete category | 
-
+| Category detail | Get category details | Update category | Update category with partial information | | Delete category | 
 
 ## API design
 
