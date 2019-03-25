@@ -73,8 +73,13 @@ A list of all implemented resources. Consider that not all resources that you ha
 ---
 
 
-
-:pencil2: *Write here your text*
+|  Resource name     | Resource url                         | Resource description                     |
+|:-----------------: |:------------------------------------:|:----------------------------------------:|
+|   Front page       |   /                                  |  List of available model-lists           |
+|   User list        |   /users/                            |  Registered user list                    |
+|   User detail      |   /users/{id}                        |  User details                            |
+|   User reviews     |   /users/{id}/reviews/               |  List of reviews from specific user      |
+|   User comments    |   /users/{id}/comments/              |  List of comments from specific user     |
 
 
 
