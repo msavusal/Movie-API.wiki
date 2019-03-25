@@ -95,6 +95,7 @@ A list of all implemented resources. Consider that not all resources that you ha
 |   Actor detail     |              |GET, PUT, DELETE        |  Actor details                           |
 |   Category list    |              |GET, POST               |  Descriptive Movie Categories            |
 |   Category detail  |              |GET, PUT, PATCH, DELETE |  Category details                        |
+|   Trailer          |      No      |GET, PUT, PATCH, DELETE |  Category details                        |
 
 
 ## Resources implementation
