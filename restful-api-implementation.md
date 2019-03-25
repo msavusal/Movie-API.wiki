@@ -73,14 +73,28 @@ A list of all implemented resources. Consider that not all resources that you ha
 ---
 
 
-|  Resource name     | Resource url                         | Resource description                     |
-|:-----------------: |:------------------------------------:|:----------------------------------------:|
-|   Front page       |   /                                  |  List of available model-lists           |
-|   User list        |   /users/                            |  Registered user list                    |
-|   User detail      |   /users/{id}                        |  User details                            |
-|   User reviews     |   /users/{id}/reviews/               |  List of reviews from specific user      |
-|   User comments    |   /users/{id}/comments/              |  List of comments from specific user     |
-
+|  Resource name     | Implemented  | Supported requests    | Resource description                     |
+|:-----------------: |:------------:|:---------------------:|:----------------------------------------:|
+|   Front page       |   /          |                        |  List of available model-lists           |
+|   User list        |   /users/    |                        |  Registered user list                    |
+|   User detail      |   /users/{id} |                       |  User details                            |
+|   User reviews     |   /users/{id}/reviews/ |              |  List of reviews from specific user      |
+|   User comments    |   /users/{id}/comments/ |             |  List of comments from specific user     |
+|   User actors      |   /users/{id}/actors/   |             |  List of added actors from specific user |
+|   Movie list       |   /movies/               |            |  Movie resources                         |
+|   Movie detail     |   /movies/{id}           |            |  Movie details                           |
+|   Movie actors     |   /movies/{id}/actors/     |          |  List of actors in the movie             |
+|   Movie categories |   /movies/{id}/categories/   |        |  List of categories in the movie         |
+|   Review list      |   /movies/{id}/reviews/       |       |  List of specific movie reviews          |
+|   Review detail    |   /movies/{id}/reviews/{id}    |      |  Review details from specific movie      |
+|   Comment list     |   /movies/{id}/comments/        |     |  List of specific movie comments         |
+|   Comment detail   |   /movies/{id}/comments/{id} |        |  Comment details from specific movie     |
+|   Group list       |   /groups/        |                   |  Registered groups list                  |
+|   Group detail     |   /groups/{id}     |                  |  User group details                      |
+|   Actor list       |   /actors/        |                   |  Actors who appear in movies             |
+|   Actor detail     |   /actors/{id}     |                  |  Actor details                           |
+|   Category list    |   /categories/     |                  |  Descriptive Movie Categories            |
+|   Category detail  |   /categories/{id}  |                 |  Category details                        |
 
 
 ## Resources implementation
