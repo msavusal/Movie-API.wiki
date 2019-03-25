@@ -73,18 +73,18 @@ A list of all implemented resources. Consider that not all resources that you ha
 ---
 
 
-|  Resource name     | Implemented  | Supported requests    | Resource description                     |
-|:-----------------: |:------------:|:---------------------:|:----------------------------------------:|
-|   Front page       |     Yes      |                       |  List of available model-lists           |
-|   User list        |              |                       |  Registered user list                    |
-|   User detail      |              |                       |  User details                            |
-|   User reviews     |              |                       |  List of reviews from specific user      |
-|   User comments    |              |                       |  List of comments from specific user     |
-|   User actors      |              |                       |  List of added actors from specific user |
-|   Movie list       |              |                       |  Movie resources                         |
-|   Movie detail     |              |                       |  Movie details                           |
-|   Movie actors     |              |                       |  List of actors in the movie             |
-|   Movie categories |              |                       |  List of categories in the movie         |
+|  Resource name     | Implemented  | Supported requests     | Resource description                     |
+|:-----------------: |:------------:|:----------------------:|:----------------------------------------:|
+|   Front page       |     Yes      |GET                     |  List of available model-lists           |
+|   User list        |              |GET, POST               |  Registered user list                    |
+|   User detail      |              |GET, PUT, PATCH, DELETE |  User details                            |
+|   User reviews     |              |GET                     |  List of reviews from specific user      |
+|   User comments    |              |GET                     |  List of comments from specific user     |
+|   User actors      |              |GET                     |  List of added actors from specific user |
+|   Movie list       |              |GET, POST               |  Movie resources                         |
+|   Movie detail     |              |GET, PUT, PATCH, DELETE |  Movie details                           |
+|   Movie actors     |              |                        |  List of actors in the movie             |
+|   Movie categories |              |                        |  List of categories in the movie         |
 |   Review list      |              |                       |  List of specific movie reviews          |
 |   Review detail    |              |                       |  Review details from specific movie      |
 |   Comment list     |              |                       |  List of specific movie comments         |
