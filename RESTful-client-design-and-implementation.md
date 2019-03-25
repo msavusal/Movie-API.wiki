@@ -112,11 +112,12 @@ You can get a maximum of 2.0 points in this section:
 
 ---
 
+Client application description
+The clients purpose is clearly described
+Description of the API client not just a GUI
 
-
-:pencil2: *Write here your text*
-
-
+Functional requirements:
+DIAGRAM HERE
 
 ## Client design
 ### GUI layout
