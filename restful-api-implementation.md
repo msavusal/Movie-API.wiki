@@ -221,5 +221,3 @@ In this section you can get a maximum of <strong>14</strong> points:
 |List of implemented resources|  Tuomas Savusalo, Markus Savusalo  |     1 hour       | 
 |  Resources implementation   |  Jaakko Seppänen, Markus Savusalo, Tuomas Savusalo    |   8 hours  | 
 |          Testing            |  Jaakko Seppänen, Markus Savusalo  |     13 hours     | 
-|                             |                                    |                  | 
-|                             |                                    |                  | 
