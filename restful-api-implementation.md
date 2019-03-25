@@ -83,18 +83,18 @@ A list of all implemented resources. Consider that not all resources that you ha
 |   User actors      |              |GET                     |  List of added actors from specific user |
 |   Movie list       |              |GET, POST               |  Movie resources                         |
 |   Movie detail     |              |GET, PUT, PATCH, DELETE |  Movie details                           |
-|   Movie actors     |              |                        |  List of actors in the movie             |
-|   Movie categories |              |                        |  List of categories in the movie         |
-|   Review list      |              |                       |  List of specific movie reviews          |
-|   Review detail    |              |                       |  Review details from specific movie      |
-|   Comment list     |              |                       |  List of specific movie comments         |
-|   Comment detail   |              |                       |  Comment details from specific movie     |
-|   Group list       |              |                       |  Registered groups list                  |
-|   Group detail     |              |                       |  User group details                      |
-|   Actor list       |              |                       |  Actors who appear in movies             |
-|   Actor detail     |              |                       |  Actor details                           |
-|   Category list    |              |                       |  Descriptive Movie Categories            |
-|   Category detail  |              |                       |  Category details                        |
+|   Movie actors     |              |GET                     |  List of actors in the movie             |
+|   Movie categories |              |GET                     |  List of categories in the movie         |
+|   Review list      |              |GET, POST               |  List of specific movie reviews          |
+|   Review detail    |              |GET, PUT, PATCH, DELETE |  Review details from specific movie      |
+|   Comment list     |              |GET, POST               |  List of specific movie comments         |
+|   Comment detail   |              |GET, PUT, PATCH, DELETE |  Comment details from specific movie     |
+|   Group list       |              |GET, POST               |  Registered groups list                  |
+|   Group detail     |              |GET, PUT, PATCH, DELETE |  User group details                      |
+|   Actor list       |              |GET, POST               |  Actors who appear in movies             |
+|   Actor detail     |              |GET, PUT, DELETE        |  Actor details                           |
+|   Category list    |              |GET, POST               |  Descriptive Movie Categories            |
+|   Category detail  |              |GET, PUT, PATCH, DELETE |  Category details                        |
 
 
 ## Resources implementation
