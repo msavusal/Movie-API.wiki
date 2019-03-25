@@ -89,6 +89,8 @@ A list of all implemented resources. Consider that not all resources that you ha
 |   Review detail    |              |GET, PUT, PATCH, DELETE |  Review details from specific movie      |
 |   Comment list     |              |GET, POST               |  List of specific movie comments         |
 |   Comment detail   |              |GET, PUT, PATCH, DELETE |  Comment details from specific movie     |
+|   Group list       |              |GET, POST               |  Registered groups list                  |
+|   Group detail     |              |GET, PUT, PATCH, DELETE |  User group details                      |
 |   Actor list       |              |GET, POST               |  Actors who appear in movies             |
 |   Actor detail     |              |GET, PUT, DELETE        |  Actor details                           |
 |   Category list    |              |GET, POST               |  Descriptive Movie Categories            |
