@@ -116,7 +116,10 @@ Client application description
 The clients purpose is clearly described
 Description of the API client not just a GUI
 
+The client application “Movie Database Client”) consists of an Hhuman-Machine Interface for enabling connection to, manipulation and selection of a movie, movie review and rating database. The client sends (uploads) user information, user reviews, movies and movie actor details to the server with HTTP requests.
+
 Functional requirements:
+The activity diagram of the client application
 DIAGRAM HERE
 
 ## Client design
