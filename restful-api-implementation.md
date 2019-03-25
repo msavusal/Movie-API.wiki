@@ -89,12 +89,12 @@ A list of all implemented resources. Consider that not all resources that you ha
 |   Review detail    |              |                       |  Review details from specific movie      |
 |   Comment list     |              |                       |  List of specific movie comments         |
 |   Comment detail   |              |                       |  Comment details from specific movie     |
-|   Group list       |              |                   |  Registered groups list                  |
-|   Group detail     |              |                  |  User group details                      |
-|   Actor list       |              |                   |  Actors who appear in movies             |
-|   Actor detail     |              |                  |  Actor details                           |
-|   Category list    |              |                  |  Descriptive Movie Categories            |
-|   Category detail  |              |                 |  Category details                        |
+|   Group list       |              |                       |  Registered groups list                  |
+|   Group detail     |              |                       |  User group details                      |
+|   Actor list       |              |                       |  Actors who appear in movies             |
+|   Actor detail     |              |                       |  Actor details                           |
+|   Category list    |              |                       |  Descriptive Movie Categories            |
+|   Category detail  |              |                       |  Category details                        |
 
 
 ## Resources implementation
