@@ -123,8 +123,8 @@ The APi functions by receiving HTTP requests and JSON objects to interact with a
  
 Functional requirements:
 The activity diagram of the client application
-![](https://github.com/msavusal/Movie-API/blob/master/uploads/activity%20diagram.png)
-DIAGRAM HERE
+![Activity diagram](https://github.com/msavusal/Movie-API/blob/master/uploads/activity%20diagram.png)
+![Use case diagram](https://github.com/msavusal/Movie-API/blob/master/uploads/use%20case%20diagram.png)
 
 ## Client design
 ### GUI layout
