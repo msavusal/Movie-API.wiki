@@ -114,10 +114,13 @@ You can get a maximum of 2.0 points in this section:
 
 Client application description
 The clients purpose is clearly described
+
+The client application “Movie Database Client”) consists of a Human-Machine Interface for enabling connection to, manipulation and selection of a movie, movie review and rating database. The client sends (uploads) user information, user reviews, movies and movie actor details to the server with HTTP requests. The client can view (download) information from the database in the form of user information, user reviews, movies and movie actor details. The goal of the API is to create a horizontal, multi-user environment to allow the maintenance and updating of the movie database to be as easy as possible. Hierarchy is minimal, and the average user has, for the most part, the same privileges and actions as an admin. The only limitation on modifying the database is that only admins can create and delete user groups, and modify user, category and group resources.
+
 Description of the API client not just a GUI
 
-The client application “Movie Database Client”) consists of an Human-Machine Interface for enabling connection to, manipulation and selection of a movie, movie review and rating database. The client sends (uploads) user information, user reviews, movies and movie actor details to the server with HTTP requests. The client can view (download) information from the database in the form of user information, user reviews, movies and movie actor details.
-
+The APi functions by receiving HTTP requests and JSON objects to interact with a database. The API uses GET, POST, PUT and DELETE HTTP requests to manipulate resources in the database. Some resources are restricted and can be used only by clients with admin privileges. 
+ 
 Functional requirements:
 The activity diagram of the client application
 DIAGRAM HERE
