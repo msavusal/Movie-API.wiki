@@ -76,7 +76,7 @@ Explain how you would improve your RESTful API and your client application. Try 
 
 
 
-:pencil2: *Write here your text*
+:pencil2: The API could be improved in the future with functionality for trailers, including a platform for viewing and commenting upon them; the improvement would give an incentive for users to socialize and keep up with new movies.
 
 
 
@@ -115,7 +115,7 @@ Discuss in this section the things that you would have done differently if you s
 
 
 
-:pencil2: *Write here your text*
+:pencil2: There were a few planned features of the API that were scrapped during development; were we to do this project again, we would have either planned our project schedule to accommodate these features, or not have spent any time on them and instead further polished the other features of the API and client.
 
 
 
@@ -154,7 +154,7 @@ Comment where you encountered the main difficulties while doing your project wor
 
 
 
-:pencil2: *Write here your text*
+:pencil2: The most difficult part of the project work was designing the resources and RESTfulness of the API. This is because representational state transfers assume statelessness, there was a lot of work involved in building the client-server architecture. By contrast, the easiest part of the project was coming up with the idea for the API; all of us love movies, and were inspired by the way movies connect people with each other. IN that sense, we wanted to create a way for people with a common interest in movies to connect over the internet.
 
 
 
@@ -192,7 +192,7 @@ Make sincere comments about the course. How this course could be improved? What 
 
 ---
 
-:pencil2: *Write here your text*
+:pencil2: The course had difficult assignments to complete, and could have used more practical examples to show the RESTful qualities of APIs. However, there was a lot of good information about Web API design and implementation, and we learned valuable teamwork skills while working together on the project.
 
 # Project management
 ---
