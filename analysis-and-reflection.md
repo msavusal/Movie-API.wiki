@@ -115,7 +115,7 @@ Discuss in this section the things that you would have done differently if you s
 
 
 
-:pencil2: There were a few planned features of the API that were scrapped during development; were we to do this project again, we would have either planned our project schedule to accommodate these features, or not have spent any time on them and instead further polished the other features of the API and client.
+:pencil2: There were a few planned features of the API that were scrapped during development; for example, trailers were originally a resource for the API. were we to do this project again, we would have either planned our project schedule to accommodate these features, or not have spent any time on them and instead further polished the other features of the API and client.
 
 
 
