@@ -162,6 +162,7 @@ You can get a maximum of 1.5 points in this section:
 ---
 
 :pencil2: *Add your diagrams here*
+![GUI](https://github.com/msavusal/Movie-API/wiki/uploads/gui.png)
 
 ### Screen workflow
 
@@ -199,6 +200,7 @@ Draw the screen workflow of your client (which are the possible screens that you
 ---
 
 :pencil2: *Add your diagrams here*
+![Screen workflow](https://github.com/msavusal/Movie-API/wiki/uploads/flowchart.png)
 
 ## Client implementation
 
